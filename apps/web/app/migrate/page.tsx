@@ -35,12 +35,16 @@ export default function MigratePage() {
           </Suspense>
         )}
 
-        <section className="migrate-rewards" id="rewards" aria-labelledby="rewards-title">
-          <h2 id="rewards-title">Your rewards</h2>
-          <Suspense fallback={<p className="secondary">Loading…</p>}>
-            <RewardsArea offerConnect={gate !== null} />
-          </Suspense>
-        </section>
+        {/* The reward checker ships with the migration, not before it: until the
+            app is live there is nothing to claim and the checker is still in testing. */}
+        {gate ? null : (
+          <section className="migrate-rewards" id="rewards" aria-labelledby="rewards-title">
+            <h2 id="rewards-title">Your rewards</h2>
+            <Suspense fallback={<p className="secondary">Loading…</p>}>
+              <RewardsArea offerConnect={false} />
+            </Suspense>
+          </section>
+        )}
 
         <nav className="migrate-more" aria-label="More">
           <Link href="/migration#status">Live status &amp; clock</Link>

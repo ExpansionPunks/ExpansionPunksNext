@@ -9,3 +9,6 @@ npm-debug.log*
 !.env.example
 *.tsbuildinfo
 next-env.d.ts
+
+# CryptoPunk images: read from the chain at build time, never committed
+/public/collection/cryptopunks/

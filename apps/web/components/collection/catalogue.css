@@ -1167,3 +1167,13 @@
 .cat-sibling-lead {
   color: var(--ink);
 }
+
+/* Shown in place of the CryptoPunk when its build-time read from the chain failed. */
+.cat-sibling-missing {
+  display: grid;
+  place-items: center;
+  padding: var(--s-12);
+  background: #638596;
+  color: #fff;
+  text-align: center;
+}

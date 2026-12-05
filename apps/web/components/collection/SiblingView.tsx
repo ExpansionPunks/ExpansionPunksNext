@@ -32,20 +32,28 @@ function useSiblings(tokenId: number) {
 }
 
 /** Pixels of one static image, keyed by its src so a new src never shows the previous image. */
-function usePixels(src: string | null) {
-  const [loaded, setLoaded] = useState<{ src: string; data: ImageData } | null>(null);
+function useImagePixels(src: string | null) {
+  const [loaded, setLoaded] = useState<{ src: string; data: ImageData | null } | null>(null);
   useEffect(() => {
     if (!src) return;
     let live = true;
     loadImagePixels(src).then(
       (data) => live && setLoaded({ src, data }),
-      (error) => console.error(`Loading ${src} failed`, error),
+      (error) => {
+        console.error(`Loading ${src} failed`, error);
+        if (live) setLoaded({ src, data: null });
+      },
     );
     return () => {
       live = false;
     };
   }, [src]);
-  return loaded && loaded.src === src ? loaded.data : null;
+  const current = loaded && loaded.src === src ? loaded : null;
+  return { data: current?.data ?? null, failed: current !== null && current.data === null };
+}
+
+function usePixels(src: string | null) {
+  return useImagePixels(src).data;
 }
 
 function TieSwitch({ siblings, chosen, onChoose }: { siblings: Sibling[]; chosen: number; onChoose: (i: number) => void }) {
@@ -67,7 +75,8 @@ export function SiblingSection({ tokenId }: { tokenId: number }) {
   const [chosen, setChosen] = useState(0);
   const sibling = siblings?.[chosen];
   const punk = usePixels(punkSrc(tokenId));
-  const cryptoPunk = usePixels(sibling ? cryptoPunkSrc(sibling[0]) : null);
+  // Read from the CryptopunksData contract at build time; may be absent if that read failed.
+  const { data: cryptoPunk, failed: cryptoPunkMissing } = useImagePixels(sibling ? cryptoPunkSrc(sibling[0]) : null);
   const mask = useMemo(() => (sibling ? decodeMask(sibling[2]) : null), [sibling]);
   const difference = useMemo(() => (punk && mask ? markDifference(punk, mask) : null), [punk, mask]);
 
@@ -89,7 +98,13 @@ export function SiblingSection({ tokenId }: { tokenId: number }) {
         </figure>
         <figure className="cat-sibling-tile">
           <div className="cat-stack" style={panel}>
-            <PixelCanvas data={cryptoPunk} ground="cryptopunk" label={`CryptoPunk #${id}`} />
+            {cryptoPunkMissing ? (
+              <a className="cat-sibling-missing small" href={cryptoPunkUrl(id)} rel="noreferrer" target="_blank">
+                View on cryptopunks.app ↗
+              </a>
+            ) : (
+              <PixelCanvas data={cryptoPunk} ground="cryptopunk" label={`CryptoPunk #${id}`} />
+            )}
           </div>
           <figcaption className="small secondary">CryptoPunk #{id}</figcaption>
         </figure>
@@ -107,6 +122,10 @@ export function SiblingSection({ tokenId }: { tokenId: number }) {
         </a>{" "}
         differs from #{tokenId} in <span className="num">{formatCount(distance)}</span> of 576 pixels, so{" "}
         <span className="num">{share}%</span> of the two images is identical.
+      </p>
+      <p className="small secondary">
+        CryptoPunk images are read from the CryptoPunks data contract on Ethereum and shown here for comparison
+        only. CryptoPunks © The Infinite NODE Foundation.
       </p>
     </div>
   );
