@@ -1,0 +1,4 @@
+# Python 3.10 or newer.
+pillow==11.1.0
+pycryptodome==3.23.0
+requests==2.32.5

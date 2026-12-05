@@ -1,0 +1,12 @@
+{
+  "saltPreimage": "expansion-punks-onchain/mainnet/v2",
+  "merkleRoot": "0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41",
+  "participationTotalWei": "12049430118615795684",
+  "fundingTargetWei": "28115336943436856596",
+  "sweepSafe": {
+    "address": "0x0000000000000000000000000000000000000000",
+    "owners": [],
+    "threshold": 2,
+    "saltNonce": "0"
+  }
+}

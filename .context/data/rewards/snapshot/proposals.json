@@ -1,0 +1,629 @@
+[
+  {
+    "id": "0xf7a0ed65f9b83bfcb94846a245e2b8d9b68dbd28f171c2f16426f56937b90e5e",
+    "title": "Signaling Proposal 1: Favorite Color",
+    "state": "closed",
+    "created": 1649579089,
+    "start": 1649579067,
+    "end": 1650788667,
+    "snapshot": 14556860,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "Amber",
+      "#FFBF00",
+      "255, 191, 0",
+      "45, 100%, 50%"
+    ],
+    "type": "single-choice",
+    "scores": [
+      63,
+      83,
+      46,
+      30
+    ],
+    "scores_total": 222,
+    "votes": 21
+  },
+  {
+    "id": "0x9cf031aa29d7944d6d76866952d440ca7b7a980ef7f79458f6e51b7238bade98",
+    "title": "Signaling Proposal 2: Cardinal Directions",
+    "state": "closed",
+    "created": 1650536584,
+    "start": 1650536540,
+    "end": 1651141340,
+    "snapshot": 14627768,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "type": "ranked-choice",
+    "scores": [
+      50,
+      0,
+      0,
+      40
+    ],
+    "scores_total": 90,
+    "votes": 13
+  },
+  {
+    "id": "0xf2292a8e76f5ec6069f9320693023e0591cfb95a6fb29856b2678d07c499ce32",
+    "title": "XIP1: Refactor 55 ETH in planned Charitable Donations",
+    "state": "closed",
+    "created": 1651173663,
+    "start": 1651173648,
+    "end": 1651778448,
+    "snapshot": 14674614,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "No change to planned donations",
+      "5 Eth per month, over 11 months",
+      "11Eth per year, over 5 years"
+    ],
+    "type": "single-choice",
+    "scores": [
+      0,
+      157,
+      1017
+    ],
+    "scores_total": 1174,
+    "votes": 73
+  },
+  {
+    "id": "0xb4c913294592c4671563d86988c948b45d07e92af2e151ae8e8f048f8c0b036d",
+    "title": " XIP2: Extension of Marketing Co-Leads (up to 2 months)",
+    "state": "closed",
+    "created": 1651173887,
+    "start": 1651173883,
+    "end": 1651778683,
+    "snapshot": 14674659,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      1109,
+      8,
+      3
+    ],
+    "scores_total": 1120,
+    "votes": 68
+  },
+  {
+    "id": "0x8a0eb0cefcff5c5675c4b8a2335f3b69d1a49d27901a60c393b1e59cd540522f",
+    "title": "XIP3:  ExpansionDAO Launch Mission Statement and Treasury Allocation",
+    "state": "closed",
+    "created": 1651174019,
+    "start": 1651174013,
+    "end": 1651778813,
+    "snapshot": 14674669,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      119,
+      387,
+      360
+    ],
+    "scores_total": 866,
+    "votes": 57
+  },
+  {
+    "id": "0xeb8a84401bee668ca96a4033b59303761faaf310e54e756d32447f9c481aae85",
+    "title": "XIP4: Expansion Punk Buyback and NFTx Staking",
+    "state": "closed",
+    "created": 1651174205,
+    "start": 1651174200,
+    "end": 1651779000,
+    "snapshot": 14674681,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      771,
+      207,
+      5
+    ],
+    "scores_total": 983,
+    "votes": 79
+  },
+  {
+    "id": "0xccbc2a8a75dcdfbfcdf9737a2620b0046593f7354c11a8725e6d3288687c2fc3",
+    "title": "XIP5: Increasing ExpansionPunks royalty",
+    "state": "closed",
+    "created": 1651174414,
+    "start": 1651174409,
+    "end": 1651779209,
+    "snapshot": 14674700,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "Leave at 1%",
+      "Increase to 5%",
+      "Increase to 7.5%"
+    ],
+    "type": "single-choice",
+    "scores": [
+      8,
+      780,
+      357
+    ],
+    "scores_total": 1145,
+    "votes": 79
+  },
+  {
+    "id": "0xca60b0e1b8e314404b7c731a59cfa54e1770177371d8b3c620f33afb092f9fef",
+    "title": "XIP 6: Post Role for Head Mod/Comm. Mgr",
+    "state": "closed",
+    "created": 1651856810,
+    "start": 1651856793,
+    "end": 1652461593,
+    "snapshot": 14724754,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      423,
+      51,
+      6
+    ],
+    "scores_total": 480,
+    "votes": 47
+  },
+  {
+    "id": "0x354a0383488cf4b217e055ab81a89e21e1c086f8501d7b55b8111ee6e28bf374",
+    "title": "XIP 7: Post Role for PR Search Committee",
+    "state": "closed",
+    "created": 1651856956,
+    "start": 1651856952,
+    "end": 1652461752,
+    "snapshot": 14724769,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      482,
+      2,
+      0
+    ],
+    "scores_total": 484,
+    "votes": 45
+  },
+  {
+    "id": "0x799b80379858a56a124535099be115fb85a358db3cbea78919ede4cd3628a24d",
+    "title": "XIP 8: Purchase of an Otherside Otherdeed",
+    "state": "closed",
+    "created": 1651857048,
+    "start": 1651857048,
+    "end": 1652461848,
+    "snapshot": 14724772,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      147,
+      362,
+      6
+    ],
+    "scores_total": 515,
+    "votes": 54
+  },
+  {
+    "id": "0xe5032e4c81b41bc0d0874093d825776c5a84467850de970fa84b33c4fd479b46",
+    "title": "XIP 9: Select Head Moderator for Community",
+    "state": "closed",
+    "created": 1654029693,
+    "start": 1654029650,
+    "end": 1654634450,
+    "snapshot": 14880680,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "dubbs#0710",
+      "NWSC | Durk#2375",
+      "shots#4221",
+      "Skeemothegreat#1431"
+    ],
+    "type": "ranked-choice",
+    "scores": [
+      849,
+      191,
+      0,
+      0
+    ],
+    "scores_total": 1040,
+    "votes": 42
+  },
+  {
+    "id": "0x1de14b27efe58afa0e46f3c529c7c551cbf747ad76b6f017d7685a69a8a3481b",
+    "title": "XIP 10: Hiring a Dedicated CMO",
+    "state": "closed",
+    "created": 1654883965,
+    "start": 1654883957,
+    "end": 1655488757,
+    "snapshot": 14939819,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      209,
+      4,
+      0
+    ],
+    "scores_total": 213,
+    "votes": 26
+  },
+  {
+    "id": "0xf4edf9ebd388ca5eb6d0ca8427c385339366fccfff6a9f316bd1d1a39474c0f2",
+    "title": "XIP 11: Renew ExpansionPunks.eth ENS Registration",
+    "state": "closed",
+    "created": 1655244971,
+    "start": 1655244955,
+    "end": 1655849755,
+    "snapshot": 14964142,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      152,
+      0,
+      0
+    ],
+    "scores_total": 152,
+    "votes": 12
+  },
+  {
+    "id": "0x22854f89e3ceb1cd8eb591ea974b59f200be5ce07392b73f447a0901ac5f5371",
+    "title": "XIP 12: Donation to OutRight Action International",
+    "state": "closed",
+    "created": 1657256022,
+    "start": 1657255803,
+    "end": 1657860603,
+    "snapshot": 15099889,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      183,
+      0,
+      0
+    ],
+    "scores_total": 183,
+    "votes": 10
+  },
+  {
+    "id": "0x6315d0164101bb5b329814b9a3d7d3c41e8dd2c7a60e951be3c6ab25cc12df68",
+    "title": "XIP 13: Appreciatiom for External xPunk Contribution related to XIP7",
+    "state": "closed",
+    "created": 1657256890,
+    "start": 1657256879,
+    "end": 1657861679,
+    "snapshot": 15099952,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      94,
+      84,
+      0
+    ],
+    "scores_total": 178,
+    "votes": 13
+  },
+  {
+    "id": "0x9d2b73879c43cfa58793c51710b161700cc6b62f981025dc3dd94c0604b12d04",
+    "title": "XIP 14: Hiring Paff as ExpansionPunks CMO",
+    "state": "closed",
+    "created": 1659765159,
+    "start": 1659765139,
+    "end": 1660369939,
+    "snapshot": 15286983,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      395,
+      0,
+      1
+    ],
+    "scores_total": 396,
+    "votes": 34
+  },
+  {
+    "id": "0x1245a61859cb511321fc03ef3d0df1b2834a24bb1f7ca0e0acf56362248f645a",
+    "title": "XIP 15: Adding Paff (CMO) to Multi-Sig Wallet (MSW) Team",
+    "state": "closed",
+    "created": 1661373668,
+    "start": 1661373657,
+    "end": 1661978457,
+    "snapshot": 15405046,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      329,
+      0,
+      1
+    ],
+    "scores_total": 330,
+    "votes": 23
+  },
+  {
+    "id": "0x5dd06a13529bacef62de568f27a537bff3878253714662b70450a0c2bbc3e75b",
+    "title": "XIP 16: Extend Term of the Community Moderation Team",
+    "state": "closed",
+    "created": 1661716618,
+    "start": 1661716605,
+    "end": 1662321405,
+    "snapshot": 15429763,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      453,
+      71,
+      135
+    ],
+    "scores_total": 659,
+    "votes": 25
+  },
+  {
+    "id": "0x3f1f928c43f12355d23673c9f52c7c7abb5adad74559ed9efa7a746972d96c10",
+    "title": "XIP 17: ExpansionPunks PR Search (XIP7) Outcome & Next Steps",
+    "state": "closed",
+    "created": 1663005099,
+    "start": 1663005033,
+    "end": 1663609833,
+    "snapshot": 15522206,
+    "author": "0xcB25BF20256b54B3797128d49b6808439b61b0A3",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      30,
+      294,
+      38
+    ],
+    "scores_total": 362,
+    "votes": 32
+  },
+  {
+    "id": "0x96b747a62dec3bd2adaca53b56fa546da9f9b5230ec75abae4e8035ff8bfb677",
+    "title": "Marketing Budget for CMO to Build Out A Dedicated Team",
+    "state": "closed",
+    "created": 1664377962,
+    "start": 1664377950,
+    "end": 1664982750,
+    "snapshot": 15632649,
+    "author": "0xcB25BF20256b54B3797128d49b6808439b61b0A3",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      176,
+      29,
+      0
+    ],
+    "scores_total": 205,
+    "votes": 19
+  },
+  {
+    "id": "0xde1a6680bdf4a3b5c13e137ce2aad033b1ea0bd991b63ee0476f7dfbffc6a69d",
+    "title": "Protocol and structure for future DAO payments",
+    "state": "closed",
+    "created": 1664378166,
+    "start": 1664378157,
+    "end": 1664982957,
+    "snapshot": 15632666,
+    "author": "0xcB25BF20256b54B3797128d49b6808439b61b0A3",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      180,
+      0,
+      4
+    ],
+    "scores_total": 184,
+    "votes": 14
+  },
+  {
+    "id": "0x9daf777befee593f093e930b5f3129943f2cad55c0e7f909ddb4e74234e1ff55",
+    "title": " Infrastructure: IPFS",
+    "state": "closed",
+    "created": 1665986744,
+    "start": 1665986678,
+    "end": 1666591478,
+    "snapshot": 15765921,
+    "author": "0x6D8dEC3fD68D94a7189A98346EA52B4D32e00012",
+    "choices": [
+      "Increase Pinata Plan",
+      "Own Decentralized Solution "
+    ],
+    "type": "single-choice",
+    "scores": [
+      19,
+      34
+    ],
+    "scores_total": 53,
+    "votes": 4
+  },
+  {
+    "id": "0x1a711465cc351be3e96ce32a803a94a45098f2e0d306f335d313dfc3195fbe08",
+    "title": "XIP 21: $2,500 USD Donation to fund Meta Masquerade IRL Gallery Exhibition 2022",
+    "state": "closed",
+    "created": 1666812467,
+    "start": 1666812459,
+    "end": 1667417259,
+    "snapshot": 15834332,
+    "author": "0xcB25BF20256b54B3797128d49b6808439b61b0A3",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      207,
+      71,
+      2
+    ],
+    "scores_total": 280,
+    "votes": 23
+  },
+  {
+    "id": "0x943e4b8741249caaa690b871b43dc454f9f4f08dfa4385b207bbb543765bbaa1",
+    "title": "XIP 22: Use DAO Treasury ETH/WETH to acquire a CryptoPunk.",
+    "state": "closed",
+    "created": 1673355385,
+    "start": 1673355378,
+    "end": 1673960178,
+    "snapshot": 16376541,
+    "author": "0xcB25BF20256b54B3797128d49b6808439b61b0A3",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      1131,
+      38,
+      1
+    ],
+    "scores_total": 1170,
+    "votes": 78
+  },
+  {
+    "id": "0x3009c4a03bebef8765d07168be59a6113f8529e8ad26a378cc75334b9f9129ce",
+    "title": "XIP 23: Expansion Punks Ownership and  Growth Proposal (New Horizons)",
+    "state": "closed",
+    "created": 1711731581,
+    "start": 1711731581,
+    "end": 1712336381,
+    "snapshot": 19540992,
+    "author": "0x1f01D99a90AD0C752e7765de29c386a169BD9E37",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      476,
+      220,
+      0
+    ],
+    "scores_total": 696,
+    "votes": 31
+  },
+  {
+    "id": "0xa9c1feaca3f1b313e599a477bfba53211316e5f890de4c6c14ae782d8a82f782",
+    "title": "XIP 24: Put xPunks fully onchain",
+    "state": "closed",
+    "created": 1778440478,
+    "start": 1778482800,
+    "end": 1779087600,
+    "snapshot": 25066711,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "type": "basic",
+    "scores": [
+      266,
+      0,
+      0
+    ],
+    "scores_total": 266,
+    "votes": 16
+  },
+  {
+    "id": "0x9f9223a38b26a9a1aaf1069db234290a95e4c5885263c12512968b9b0cc58ecb",
+    "title": "# XIP 25: Wind down DAO governance and distribute the treasury",
+    "state": "closed",
+    "created": 1778440759,
+    "start": 1778482800,
+    "end": 1779087600,
+    "snapshot": 25066734,
+    "author": "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+    "choices": [
+      "For - Stewardship",
+      "For - Raffle",
+      "Against",
+      "Abstain"
+    ],
+    "type": "approval",
+    "scores": [
+      139,
+      84,
+      0,
+      0
+    ],
+    "scores_total": 212,
+    "votes": 15
+  }
+]

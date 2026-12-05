@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-04T16:14:17+00:00",
+  "gitCommit": "53e721744149b8d6498f420f06107452636e2b57",
+  "snapshotBlock": 25529960,
+  "snapshotBlockHash": "0xa6f8db355e7e0dfd8e72f2799f04d3d16144385e36da75b0de6728294194c211",
+  "snapshotTimestamp": 1784020991,
+  "deployBlock": 13026517,
+  "contract": "0x0d0167a823c6619d430b1a96ad85b888bcf97c37",
+  "snapshotSpace": "expansiondao.eth",
+  "rpcProvider": "infura",
+  "poolWei": "12049430118615795684",
+  "rubricVersion": "1.0.0",
+  "merkleRoot": "0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41",
+  "merkleLeafCount": 3016,
+  "transfersWritten": 30795,
+  "hashes": {
+    "rubric": "sha256:c47ec23129990f0d36566d43532b5c2c7b7b3a0f8f9a7615e4d39394afcfef04",
+    "knownAddresses": "sha256:ff27993b9eeeed1d23622f622bcc3f3aea590fc3533656da5b17b0ab87146f19",
+    "exclusions": "sha256:3a4feafd8d6c436758ae7b35cd47a8794ee4647bb5b1da8ecb9be38a03514b54",
+    "transfers": "sha256:8c96f8a5bd8e6e31ae3775cc5b83152848aadfbfff0e538161321d9972fc2938",
+    "votes": "sha256:34a9322fc84684f07221a3d95fd99fe35eed694e3fd3d664e1df73cc32f84d42",
+    "proposals": "sha256:da0e36a73b4ec94de0c63a2e6c5e365516e224f001e882d1441c2844ab4078ce",
+    "walletMetrics": "sha256:7a7dc578970584b75b95f6eff48ac96e3a747560f3e9d80c057daf05f2f74e59",
+    "scores": "sha256:f49663f511a41ed3fdcb2e6781e94884e108d2f6a32283a4bbece29ae42220d8",
+    "allocations": "sha256:4aef2663bd41eb0172440f46b4561c21c953be818c25f42199c888f6f31c79e1",
+    "merkle": "sha256:6aece3804f947a7f4e59d8ef209ed23287e1a7273e3cb2be730db77018e069a0"
+  }
+}
