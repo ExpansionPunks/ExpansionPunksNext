@@ -1,0 +1,9 @@
+# LF on every platform. Several files are committed by sha256, and a CRLF
+# checkout would change their bytes.
+* text=auto eol=lf
+
+*.png binary
+*.bin binary
+*.deflate binary
+*.ico binary
+*.woff2 binary

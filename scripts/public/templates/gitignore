@@ -1,0 +1,26 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Dependencies
+node_modules/
+
+# Environment: never commit keys or RPC URLs
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated locally by tests and checks
+test-output/
+verify/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

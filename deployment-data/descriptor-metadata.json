@@ -1,0 +1,50 @@
+{
+  "description": "Descriptor encoding metadata",
+  "format": "fixed-width, 10 bytes per punk",
+  "bytesPerPunk": 10,
+  "maxLayers": 9,
+  "paddingByte": "0xFF",
+  "totalBytes": 100000,
+  "tokenRange": [
+    10000,
+    19999
+  ],
+  "sstore2Chunks": [
+    {
+      "index": 0,
+      "offset": 0,
+      "length": 24570
+    },
+    {
+      "index": 1,
+      "offset": 24570,
+      "length": 24570
+    },
+    {
+      "index": 2,
+      "offset": 49140,
+      "length": 24570
+    },
+    {
+      "index": 3,
+      "offset": 73710,
+      "length": 24570
+    },
+    {
+      "index": 4,
+      "offset": 98280,
+      "length": 1720
+    }
+  ],
+  "layerCountDistribution": {
+    "1": 1,
+    "2": 83,
+    "3": 1687,
+    "4": 5384,
+    "5": 2414,
+    "6": 394,
+    "7": 31,
+    "8": 5,
+    "9": 1
+  }
+}
