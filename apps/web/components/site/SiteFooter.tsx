@@ -1,9 +1,9 @@
-import { evidenceLinks, evidencePublished } from "@/lib/evidence-links";
+import { evidenceLinks, isEvidencePublished } from "@/lib/evidence-links";
 import { officialLinks } from "@/lib/site-data";
 import { MAINNET_LEGACY_ADDRESS, stageConfig } from "@/lib/stage";
 
 // The deployment record exists only once mainnet is live and the repo is public.
-const showContracts = stageConfig.stage === "mainnet" && stageConfig.migrationEnabled && evidencePublished;
+const showContracts = stageConfig.stage === "mainnet" && stageConfig.migrationEnabled && isEvidencePublished(evidenceLinks.deployment.record);
 
 const links = [
   { href: officialLinks.snapshot, label: "Snapshot votes" },

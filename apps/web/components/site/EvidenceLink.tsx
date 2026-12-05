@@ -1,4 +1,4 @@
-import { evidencePublished } from "@/lib/evidence-links";
+import { isEvidencePublished } from "@/lib/evidence-links";
 
 type EvidenceLinkProps = {
   href: string;
@@ -10,13 +10,13 @@ type EvidenceLinkProps = {
 /**
  * A claim's receipt.
  *
- * Before the repo is public these paths 404, and a dead link under a claim is
- * worse than no link: it looks like evidence while proving nothing. So this
- * renders plain text until publication, and the same component becomes a link
- * afterwards without any copy changing.
+ * Until a path is public it 404s, and a dead link under a claim is worse than
+ * no link: it looks like evidence while proving nothing. So this renders plain
+ * text until that path is published (see isEvidencePublished), and the same
+ * component becomes a link afterwards without any copy changing.
  */
 export function EvidenceLink({ href, children, pendingLabel }: EvidenceLinkProps) {
-  if (!evidencePublished) {
+  if (!isEvidencePublished(href)) {
     return (
       <span className="evidence-pending" title={pendingLabel ?? "Published with the release"}>
         {children}

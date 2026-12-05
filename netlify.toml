@@ -11,6 +11,13 @@
   # Ship stage: public narrative site, wallet + migration gated.
   NEXT_PUBLIC_SITE_STAGE = "content"
 
+# Evidence links go live on production only, pinned to the release tag. Push the
+# tag before or with the merge to main, or the links 404. Deploy previews keep
+# them as plain text.
+[context.production.environment]
+  NEXT_PUBLIC_EVIDENCE_PUBLISHED = "true"
+  NEXT_PUBLIC_EVIDENCE_REF = "site-v1"
+
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 

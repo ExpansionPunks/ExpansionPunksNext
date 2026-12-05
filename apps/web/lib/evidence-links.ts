@@ -23,12 +23,29 @@ const REPO = "https://github.com/ExpansionPunks/ExpansionPunksNext";
  */
 export const evidencePublished = process.env.NEXT_PUBLIC_EVIDENCE_PUBLISHED === "true";
 
-// Point this at the release tag once it is cut, so each claim keeps pointing at
-// the bytes that backed it instead of a moving branch.
-const REF = "main";
+// The release tag the links point at, so each claim keeps pointing at the bytes
+// that backed it instead of a moving branch. Set per deploy context in
+// netlify.toml; a new tag is a config change, not a code change.
+const REF = process.env.NEXT_PUBLIC_EVIDENCE_REF || "main";
 
 const blob = (path: string) => `${REPO}/blob/${REF}/${path}`;
 const tree = (path: string) => `${REPO}/tree/${REF}/${path}`;
+
+/**
+ * Paths the public repo does not carry yet, even once it is live: the
+ * deployment record exists only after mainnet, and the XIP differences
+ * register waits for its holder-facing rewrite. Links to them stay plain text.
+ * Remove a path here in the same change that publishes it.
+ */
+const NOT_YET_PUBLISHED = new Set([
+  blob("docs/mainnet-deployment-record.md"),
+  blob("docs/xip-implementation-differences.md"),
+]);
+
+/** Whether this evidence link resolves today. */
+export function isEvidencePublished(href: string) {
+  return evidencePublished && !NOT_YET_PUBLISHED.has(href);
+}
 
 export const evidenceLinks = {
   repo: REPO,

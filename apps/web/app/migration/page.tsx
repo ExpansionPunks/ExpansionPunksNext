@@ -9,7 +9,7 @@ import { LaunchLedger, LaunchSummary, MigrateLabel } from "@/components/site/Lau
 import { ButtonLink } from "@/components/ui/Button";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
-import { evidenceLinks, evidencePublished } from "@/lib/evidence-links";
+import { evidenceLinks, evidencePublished, isEvidencePublished } from "@/lib/evidence-links";
 import { rewardsEnabled } from "@/lib/rewards-contracts";
 import { officialLinks } from "@/lib/site-data";
 import "../migrate/migrate.css";
@@ -232,7 +232,7 @@ export default function MigrationPage() {
                 <EvidenceLink href={evidenceLinks.deployment.differences}>
                   Full implementation register on GitHub
                 </EvidenceLink>
-                {evidencePublished ? "." : " publishes with the release."}
+                {isEvidencePublished(evidenceLinks.deployment.differences) ? "." : " publishes with the release."}
               </p>
             </div>
           </details>
