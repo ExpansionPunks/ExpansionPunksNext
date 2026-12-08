@@ -29,7 +29,7 @@ export function ConnectPanel({ environment, chainLabel, switching, onSwitch, onR
         <div className="migrate-panel migrate-panel-enter" data-testid="connect-disconnected">
           <h2>Connect the wallet holding your xPunks</h2>
           <p className="secondary">
-            Connecting only reads which punks you hold — nothing is signed until you confirm.
+            Connecting only reads which punks you hold. Nothing is signed until you confirm.
           </p>
           <WalletButton />
         </div>

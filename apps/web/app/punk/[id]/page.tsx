@@ -96,12 +96,15 @@ export default async function PunkPage({ params }: PunkPageProps) {
     return [{ layer, attribute, category, total: catalogue.attributeTotals[layer.attribute] }];
   });
 
-  const others = countTotal - 1;
   const rarity = [
     `One of ${formatCount(typeOption.total)} ${type} xPunks.`,
     attributeIds.length === 0
-      ? `It has no attributes, like ${others === 1 ? "one other" : `${formatCount(others)} others`}.`
-      : `It has ${attributeCountLabel(attributeIds.length)}, like ${others === 0 ? "no other punk" : others === 1 ? "one other" : `${formatCount(others)} others`}.`,
+      ? countTotal === 1
+        ? "The only punk with no attributes."
+        : `One of ${formatCount(countTotal)} with no attributes.`
+      : countTotal === 1
+        ? `The only punk with ${attributeCountLabel(attributeIds.length)}.`
+        : `One of ${formatCount(countTotal)} with ${attributeCountLabel(attributeIds.length)}.`,
   ].join(" ");
 
   const previous = tokenId > TOKEN_MIN ? tokenId - 1 : TOKEN_MIN + TOKEN_COUNT - 1;

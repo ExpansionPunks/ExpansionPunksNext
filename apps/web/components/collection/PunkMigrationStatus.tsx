@@ -23,7 +23,7 @@ export function PunkMigrationStatus({ tokenId }: { tokenId: number }) {
   });
 
   if (PERMANENTLY_BURNED.has(tokenId)) {
-    return <>Burned on the legacy contract — cannot be migrated</>;
+    return <>Burned on the legacy contract; cannot be migrated</>;
   }
 
   return (

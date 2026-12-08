@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ProjectChapter } from "@/components/content/ProjectChapter";
 import styles from "@/components/content/content.module.css";
 import { ButtonLink } from "@/components/ui/Button";
@@ -42,7 +43,7 @@ export default function ProjectPage() {
     <>
       <PageHeader
         title="What is ExpansionPunks?"
-        lead="10,000 punks launched in 2021 to fill the gaps in CryptoPunks — same 24×24 pixels and original traits, with more people in them."
+        lead="10,000 punks launched in 2021 to fill the gaps in CryptoPunks: same 24×24 pixels and original traits, with more people in them."
       />
 
       <ProjectChapter
@@ -107,16 +108,15 @@ export default function ProjectPage() {
           types stay rare: 10 aliens, 23 apes and 96 zombies, alongside 9, 24 and 88 in CryptoPunks.
         </p>
         <p>
-          Checking trait combinations alone wasn&apos;t enough. In pixel art, layers overlap — a hat or
-          hairstyle can hide another trait underneath — so two punks with different trait lists can
+          Checking trait combinations alone wasn&apos;t enough. In pixel art, layers overlap (a hat or
+          hairstyle can hide another trait underneath), so two punks with different trait lists can
           still look identical. Other derivative collections missed that and ended up with visual
           clones of original CryptoPunks.
         </p>
         <p>
-          To prevent that, every candidate was perceptually hashed against all 10,000 CryptoPunks
-          (~100 million visual comparisons) and checked down to the pixel level against its closest
-          CryptoPunk match, so every single ExpansionPunk is visually distinct before the original
-          devs deployed the 2021 contract.
+          To prevent that, every candidate was compared against all 10,000 CryptoPunks (~100 million
+          visual checks) and verified pixel by pixel against its closest match. Every ExpansionPunk
+          was visually distinct before the 2021 contract launched.
         </p>
       </ProjectChapter>
 
@@ -133,15 +133,15 @@ export default function ProjectPage() {
           buyback and NFTX pool (<Source href={votes.xip4}>XIP 4</Source>), raising royalties from 1%
           to 5% (<Source href={votes.xip5}>XIP 5</Source>), donating to OutRight Action International
           for LGBTIQ rights (<Source href={votes.xip12}>XIP 12</Source>), sponsoring an IRL gallery
-          exhibition (<Source href={votes.xip21}>XIP 21</Source>), and acquiring CryptoPunk #2321 — a
-          female punk — to hold as a community (<Source href={votes.xip22}>XIP 22</Source>).
+          exhibition (<Source href={votes.xip21}>XIP 21</Source>), and acquiring CryptoPunk #2321, a
+          female punk, to hold as a community (<Source href={votes.xip22}>XIP 22</Source>).
         </p>
       </ProjectChapter>
 
       <ProjectChapter id="why-onchain" title="Why move onchain">
         <p>
           The tokens have always lived on Ethereum, but the artwork didn&apos;t. In 2021 the images
-          were hosted on IPFS through Pinata, and in 2022 traffic outgrew the plan limit — causing
+          were hosted on IPFS through Pinata, and in 2022 traffic outgrew the plan limit, causing
           punks to go dark at the end of each month. Even after patching the gateway, the legacy 2021
           contract remained tied to offchain URLs that can never be updated.
         </p>
@@ -153,7 +153,7 @@ export default function ProjectPage() {
         </p>
         <p>
           Just as important, the new contract has no admin key, no upgrade path, and no royalties
-          switch — relinquishing developer control so the collection belongs permanently to its
+          switch, relinquishing developer control so the collection belongs permanently to its
           holders. In May 2026, holders passed{" "}
           <Source href={officialLinks.votes.xip24}>XIP 24</Source> unanimously to make that move,
           alongside <Source href={officialLinks.votes.xip25}>XIP 25</Source> to wind down the DAO
@@ -162,11 +162,11 @@ export default function ProjectPage() {
       </ProjectChapter>
 
       <Section>
-        <div className={styles.actions}>
+        <div className={styles.chapterFooterActions}>
           <ButtonLink href="/migration" variant="primary">
             How migration works
           </ButtonLink>
-          <ButtonLink href="/collection">Browse the collection</ButtonLink>
+          <Link href="/collection">Browse the collection</Link>
         </div>
       </Section>
     </>

@@ -33,7 +33,7 @@ export default function MigrationPage() {
     <>
       <PageHeader
         title="How migration works"
-        lead="Burn your legacy 2021 xPunk to mint the exact same ID on the new onchain contract — art stored directly on Ethereum."
+        lead="Burn your legacy 2021 punk to mint the exact same ID on the new onchain contract, with the art stored directly on Ethereum."
       >
         <div className={styles.headerActions}>
           <ButtonLink href="/migrate" variant="primary">
@@ -43,7 +43,9 @@ export default function MigrationPage() {
         </div>
       </PageHeader>
 
-      <Section id="status" title="Live status & timeline">
+      <div className={`${styles.migrationLayout} wrap`}>
+        <div className={styles.migrationMain}>
+          <Section id="status" title="Live status & timeline">
         <div className={styles.stack}>
           {rewardsEnabled ? (
             <Suspense fallback={<p className="secondary">Reading the contracts…</p>}>
@@ -62,7 +64,7 @@ export default function MigrationPage() {
             </li>
             <li>The new contract mints the exact same token ID straight to your wallet.</li>
             <li>
-              From then on, the contract renders the image and traits directly onchain — no IPFS or external servers.
+              From then on, the contract renders the image and traits directly onchain, with no IPFS or external servers.
             </li>
           </ol>
           <p>
@@ -79,7 +81,7 @@ export default function MigrationPage() {
             migration or recover a mistake.
           </p>
           <p>
-            You don&apos;t have to migrate right away — or ever. Your legacy punk keeps working, though
+            You don&apos;t have to migrate right away, or ever. Your legacy punk keeps working, though
             its image still depends on IPFS. Migration stays open permanently even after rewards close.
           </p>
           <p>
@@ -94,9 +96,9 @@ export default function MigrationPage() {
             must be withdrawn to your wallet first.
           </p>
           <p>
-            If you migrate from a smart-contract wallet that rejects ETH or uses more than 50k gas on
-            receive, your migration still succeeds and the base reward is held for you to withdraw to
-            any address inside the 12-month window.
+            <strong>Smart-contract wallets.</strong> If you migrate from a smart-contract wallet
+            that rejects ETH or uses more than 50k gas on receive, your migration still succeeds and
+            the base reward is held for you to withdraw to any address inside the 12-month window.
           </p>
           <p>
             Use the app at <Link href="/migrate">/migrate</Link> on this site and nowhere else. Before
@@ -108,7 +110,7 @@ export default function MigrationPage() {
       <Section id="rewards" title="Rewards">
         <div className="prose">
           <p>
-            XIP 25 returns most of the DAO treasury to holders in ETH — framed in the vote as &quot;a
+            XIP 25 returns most of the DAO treasury to holders in ETH, framed in the vote as &quot;a
             community thank-you, not an investment return.&quot;
           </p>
           <ul>
@@ -127,8 +129,8 @@ export default function MigrationPage() {
               <EvidenceLink href={evidenceLinks.rewards.methodology}>How it was calculated</EvidenceLink>.
             </li>
             <li>
-              <strong>DAO xPunks raffle.</strong> The DAO recovered <span className="num">46</span>{" "}
-              legacy xPunks (40 from NFTX plus 6 held in the Safe) for the post-launch community raffle.
+              <strong>DAO punks raffle.</strong> The DAO recovered <span className="num">46</span>{" "}
+              legacy punks (40 from NFTX plus 6 held in the Safe) for the post-launch community raffle.
             </li>
           </ul>
 
@@ -174,7 +176,7 @@ export default function MigrationPage() {
         </div>
       </Section>
 
-      <Section id="changes" title="Notes vs. the original XIP text">
+      <Section id="changes" title="Differences from XIP 24 & 25">
         <div className="prose">
           <details className={styles.detailsBlock}>
             <summary>Summary of implementation details vs. XIP 24 &amp; 25</summary>
@@ -210,8 +212,8 @@ export default function MigrationPage() {
                   </tr>
                   <tr>
                     <td>Raffle supply</td>
-                    <td>~30 xPunks</td>
-                    <td>46 recovered legacy xPunks</td>
+                    <td>~30 punks</td>
+                    <td>46 recovered legacy punks</td>
                   </tr>
                   <tr>
                     <td>Royalties</td>
@@ -243,11 +245,11 @@ export default function MigrationPage() {
         <div className="prose">
           <ul>
             <li>
-              <External href={officialLinks.votes.xip24}>XIP 24 on Snapshot</External> — unanimous vote
+              <External href={officialLinks.votes.xip24}>XIP 24 on Snapshot</External>: unanimous vote
               (266 for, 0 against) to put the art onchain.
             </li>
             <li>
-              <External href={officialLinks.votes.xip25}>XIP 25 on Snapshot</External> — DAO wind-down
+              <External href={officialLinks.votes.xip25}>XIP 25 on Snapshot</External>: DAO wind-down
               and treasury distribution.
             </li>
             <li>
@@ -282,6 +284,57 @@ export default function MigrationPage() {
           </div>
         </div>
       </Section>
+        </div>
+
+        <aside className={styles.migrationRail} aria-label="Migration overview">
+          <nav className={styles.migrationToc} aria-label="On this page">
+            <p className={styles.migrationTocTitle}>On this page</p>
+            <ul className={styles.migrationTocList}>
+              <li>
+                <a href="#status">Live status &amp; timeline</a>
+              </li>
+              <li>
+                <a href="#what-happens">The swap</a>
+              </li>
+              <li>
+                <a href="#before-you-start">Good to know</a>
+              </li>
+              <li>
+                <a href="#rewards">Rewards</a>
+              </li>
+              <li>
+                <a href="#changes">Differences from XIP 24 &amp; 25</a>
+              </li>
+              <li>
+                <a href="#check">Verify &amp; links</a>
+              </li>
+            </ul>
+          </nav>
+
+          <dl className={styles.migrationFacts}>
+            <div>
+              <dt>Collection</dt>
+              <dd>10,000 punks</dd>
+            </div>
+            <div>
+              <dt>Batch limit</dt>
+              <dd>Up to 25 per tx</dd>
+            </div>
+            <div>
+              <dt>Base reward</dt>
+              <dd>0.001607 ETH / punk</dd>
+            </div>
+            <div>
+              <dt>Reward window</dt>
+              <dd>12 months</dd>
+            </div>
+            <div>
+              <dt>Migration window</dt>
+              <dd>Permanent</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
     </>
   );
 }

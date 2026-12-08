@@ -21,7 +21,7 @@ type ReviewPanelProps = {
 };
 
 export const IRREVERSIBLE_SENTENCE =
-  "Permanent swap — your legacy punks are burned as the onchain originals mint in the same transaction.";
+  "Permanent swap: your legacy punks are burned as the onchain originals mint in the same transaction.";
 
 export function rewardLine(terms: RewardTerms, count: number) {
   switch (terms.kind) {

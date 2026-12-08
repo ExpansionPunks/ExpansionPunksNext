@@ -40,14 +40,14 @@ export function HeroPlate({ punks }: { punks: readonly HeroPunk[] }) {
         aria-label={`View ExpansionPunk #${current.tokenId}`}
       >
         <figure className="plate">
-          <div className="home-hero-stage" style={{ "--k": 20 } as CSSProperties}>
+          <div className="home-hero-stage" style={{ "--k": 16 } as CSSProperties}>
             {previous !== null ? (
-              <PunkImage tokenId={previous} scale={20} alt="" className="home-hero-prev" />
+              <PunkImage tokenId={previous} scale={16} alt="" className="home-hero-prev" />
             ) : null}
             <PunkImage
               key={current.tokenId}
               tokenId={current.tokenId}
-              scale={20}
+              scale={16}
               priority={index === 0}
               alt=""
               className={previous !== null ? "home-hero-next" : undefined}

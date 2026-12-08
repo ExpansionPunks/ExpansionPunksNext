@@ -48,8 +48,85 @@
 }
 
 .firstNote {
-  font-size: var(--fs-21);
-  line-height: 1.45;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.migrationLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: var(--s-48);
+  align-items: start;
+}
+
+.migrationMain {
+  min-width: 0;
+}
+
+.migrationMain :global(.section) {
+  padding-inline: 0;
+}
+
+.migrationMain :global(.wrap) {
+  padding-inline: 0;
+}
+
+.migrationRail {
+  position: sticky;
+  top: 96px;
+  display: grid;
+  gap: var(--s-24);
+  padding-top: var(--s-24);
+  border-top: var(--rule);
+}
+
+.migrationToc {
+  display: grid;
+  gap: var(--s-12);
+}
+
+.migrationTocTitle {
+  color: var(--secondary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.migrationTocList {
+  display: grid;
+  gap: var(--s-6);
+  font-size: var(--text-sm);
+}
+
+.migrationTocList a {
+  text-decoration-color: transparent;
+}
+
+.migrationTocList a:hover {
+  text-decoration-color: currentColor;
+}
+
+.migrationFacts {
+  display: grid;
+  gap: var(--s-12);
+  padding-top: var(--s-24);
+  border-top: var(--rule);
+}
+
+.migrationFacts > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-12);
+  font-size: var(--text-sm);
+}
+
+.migrationFacts dt {
+  color: var(--secondary);
+}
+
+.migrationFacts dd {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 .address {
@@ -117,8 +194,14 @@
 }
 
 @media (max-width: 960px) {
-  .chapter {
+  .chapter,
+  .migrationLayout {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--s-24);
+  }
+
+  .migrationRail {
+    position: static;
+    order: -1;
   }
 }

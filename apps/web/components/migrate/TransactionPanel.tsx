@@ -190,7 +190,7 @@ export function TransactionPanel({
       {tx.status === "pending" && slow ? (
         <div className="migrate-slow">
           <p>
-            Taking longer than usual — low gas prices can keep a transaction queued. You can safely close this tab; the
+            Taking longer than usual. Low gas prices can keep a transaction queued. You can safely close this tab; the
             page will resume tracking when you return.
           </p>
           <Button onClick={onStopWaiting}>Stop waiting</Button>

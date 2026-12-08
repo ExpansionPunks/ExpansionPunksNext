@@ -33,36 +33,42 @@ const HERO_PUNKS: readonly HeroPunk[] = [
 export default function HomePage() {
   return (
     <div className="home wrap">
-      <HeroPlate punks={HERO_PUNKS} />
-      <div className="home-statement">
+      <header className="home-masthead">
         <h1>ExpansionPunks</h1>
-        <p>
-          10,000 punks launched in 2021 to bring more people into the Punkverse. Now the art is
-          moving directly onto Ethereum — no IPFS or servers needed.
-        </p>
-        <div className={styles.stack}>
+        <div className="home-masthead-bar">
+          <p className="home-masthead-copy">
+            10,000 pixel punks from 2021. The artwork is moving permanently onto Ethereum, with no
+            IPFS or servers.
+          </p>
           <LaunchSummary />
-          <ul className="home-doors">
-            <li>
-              <Link href="/migrate">
-                <span className="home-door-title">
-                  <MigrateLabel />
-                  <span className="home-door-arrow" aria-hidden="true">→</span>
-                </span>
-              </Link>
-            </li>
-            <li>
-              <Link href="/collection">
-                <span className="home-door-title">
-                  Browse the collection
-                  <span className="home-door-arrow" aria-hidden="true">→</span>
-                </span>
-              </Link>
-            </li>
-          </ul>
         </div>
-        <div className="home-quiet">
-          <Link href="/project">What is ExpansionPunks?</Link>
+      </header>
+      <div className="home-stage">
+        <HeroPlate punks={HERO_PUNKS} />
+        <div className="home-statement">
+          <div className={styles.stack}>
+            <ul className="home-doors">
+              <li>
+                <Link href="/migrate">
+                  <span className="home-door-title">
+                    <MigrateLabel />
+                    <span className="home-door-arrow" aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/collection">
+                  <span className="home-door-title">
+                    Browse the collection
+                    <span className="home-door-arrow" aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div className="home-quiet">
+            <Link href="/project">What is ExpansionPunks?</Link>
+          </div>
         </div>
       </div>
     </div>

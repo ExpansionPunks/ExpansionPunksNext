@@ -7,9 +7,8 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="site-header-inner wrap">
         <Link className="wordmark" href="/">
-          <BrandMark size={24} />
+          <BrandMark size={26} />
           <span>ExpansionPunks</span>
-          <span className="wordmark-tag">onchain</span>
         </Link>
         <NavLinks />
       </div>
