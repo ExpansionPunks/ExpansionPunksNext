@@ -1,0 +1,9 @@
+{
+  "description": "Round-trip validation results",
+  "totalValidated": 10000,
+  "exactMatch": 8635,
+  "nearMatch": 1365,
+  "fail": 0,
+  "error": 0,
+  "failures": []
+}

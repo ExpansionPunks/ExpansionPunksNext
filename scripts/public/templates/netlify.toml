@@ -1,0 +1,53 @@
+# The Next.js app lives in apps/web/, not the repo root. Build it there with the
+# official Next.js runtime so SSR/routes work and an index is served.
+[build]
+  base = "apps/web"
+  command = "npm run build"
+  # Relative to base, so this is apps/web/.next.
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # Ship stage: public narrative site, wallet + migration gated.
+  NEXT_PUBLIC_SITE_STAGE = "content"
+
+# Evidence links go live on production only, pinned to the release tag. Push the
+# tag before or with the merge to main, or the links 404. Deploy previews keep
+# them as plain text.
+[context.production.environment]
+  NEXT_PUBLIC_EVIDENCE_PUBLISHED = "true"
+  NEXT_PUBLIC_EVIDENCE_REF = "site-v1"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Netlify serves apps/web/public/ from its CDN and ignores the headers set in
+# next.config for those files, so their cache policy lives here.
+[[headers]]
+  for = "/punks/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/collection/layers/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/collection/cryptopunks/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/collection/siblings/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=2592000"
+[[headers]]
+  for = "/collection/atlas-24.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=2592000"
+[[headers]]
+  for = "/collection/atlas-12.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=2592000"
+[[headers]]
+  for = "/rewards-preview/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

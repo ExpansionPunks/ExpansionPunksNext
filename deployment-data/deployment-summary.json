@@ -1,0 +1,32 @@
+{
+  "description": "Final deployment summary",
+  "artStorage": {
+    "compressedBytes": 5062,
+    "uncompressedBytes": 13804,
+    "rawPixelBytes": 114624,
+    "sstore2Contracts": 11,
+    "batchCount": 11,
+    "traitCount": 14
+  },
+  "palette": {
+    "colors": 126,
+    "bytes": 504,
+    "sstore2Contracts": 1
+  },
+  "descriptor": {
+    "bytes": 100000,
+    "sstore2Contracts": 5,
+    "format": "fixed-width, 10 bytes per punk"
+  },
+  "totals": {
+    "dataBytes": 105566,
+    "sstore2Contracts": 17,
+    "estimatedGas": 33657200,
+    "estimatedEthAt20Gwei": 0.6731
+  },
+  "validation": {
+    "exactMatch": 8635,
+    "nearMatch": 1365,
+    "fail": 0
+  }
+}

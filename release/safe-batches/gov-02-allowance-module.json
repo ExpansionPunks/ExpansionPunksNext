@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "chainId": "1",
+  "createdAt": 1793098849748,
+  "meta": {
+    "name": "GOV-02: remove the Allowance Module",
+    "description": "Remove the three Allowance Module delegates with their allowances, then disable the module. docs/public/transaction-checklist.md GOV-02.",
+    "createdFromSafeAddress": "0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c"
+  },
+  "transactions": [
+    {
+      "to": "0xCFbFaC74C26F8647cBDb8c5caf80BB5b32E43134",
+      "value": "0",
+      "data": "0xdd43a79f000000000000000000000000fd96bc289b6e74a8b496d09b4c3c8fd3a76ee2e40000000000000000000000000000000000000000000000000000000000000001",
+      "contractMethod": null,
+      "contractInputsValues": null
+    },
+    {
+      "to": "0xCFbFaC74C26F8647cBDb8c5caf80BB5b32E43134",
+      "value": "0",
+      "data": "0xdd43a79f000000000000000000000000c9b6de4810585ee3f4280a38365a306f8e8957a60000000000000000000000000000000000000000000000000000000000000001",
+      "contractMethod": null,
+      "contractInputsValues": null
+    },
+    {
+      "to": "0xCFbFaC74C26F8647cBDb8c5caf80BB5b32E43134",
+      "value": "0",
+      "data": "0xdd43a79f000000000000000000000000f815f301d2ca77fedbdd424dfbca55b07f4246900000000000000000000000000000000000000000000000000000000000000001",
+      "contractMethod": null,
+      "contractInputsValues": null
+    },
+    {
+      "to": "0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c",
+      "value": "0",
+      "data": "0xe009cfde0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000cfbfac74c26f8647cbdb8c5caf80bb5b32e43134",
+      "contractMethod": null,
+      "contractInputsValues": null
+    }
+  ]
+}
