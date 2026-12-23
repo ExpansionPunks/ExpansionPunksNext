@@ -1,0 +1,44 @@
+== Logs ==
+  === VERIFIED: all 8 parts at their CREATE2 addresses, code equal to the local compile ===
+  descriptor chunk 0: 0x599bBE465d2b6479a20ffFF11e9846E4bb070713
+  descriptor chunk 1: 0xd0d6fBCa4A4cb6D9bdcF5D073a4bE07D0a9E5A17
+  descriptor chunk 2: 0x8bE5a2802Aa1a67D59c7dC0990f73b4708f80d0d
+  PackedDescriptorV2: 0xa84fB7949d8d1778a6c253d7De1e4bB35E6984dD
+  art pointer: 0x2Dae0Ea838DCAE82150268c550dF163a7efF4878
+  RendererV2: 0x18d68e939bc89a4eE5Ab33008E830D6798E0C142
+  RewardsDistributor: 0xce5D7f00eB7759C03973b785A9b46ca76B507885
+  ExpansionPunksOnchainV2: 0x49e629252049Df49E355C8Bc977c44186D9AF395
+  salt preimage: expansion-punks-onchain/mainnet/v2
+  merkleRoot:
+  0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41
+  participationTotal (wei): 12049430118615795684
+  fundingTarget (wei): 28115336943436856596
+  sweep Safe: 0xfc722228615A5ab06cBd390D5862305d0C93D9f9
+  forced ETH already at the distributor (wei): 0
+  treasury Safe balance (wei): 45164767062052652280
+  
+  === INIT-01: the Safe transaction to sign ===
+  Safe: 0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c
+  to: 0xce5D7f00eB7759C03973b785A9b46ca76B507885
+  value (wei): 28115336943436856596
+  data:
+  0xbe13f47c00000000000000000000000049e629252049df49e355c8bc977c44186d9af395380b01129a498b606d1552e799baa5865c39bdc2bba8c27b9feadbe7e7ca788e
+  operation: 0 (CALL)   safeTxGas: 0   baseGas: 0   gasPrice: 0
+  gasToken: 0x0000000000000000000000000000000000000000
+  refundReceiver: 0x0000000000000000000000000000000000000000
+  nonce: 88
+  domain hash:
+  0xe036fdbe78dfb3f4217b10c50625216bc082e4143c707ffe2cbcf53120079b75
+  message hash:
+  0x4fd473c2e5f205dbf632265623be346ef2811d3fcebd488bb87d8b3e2a63dcfb
+  safeTxHash:
+  0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952
+  INIT-01 executed from the Safe on a local fork: PASSED. One punk migrated after it.
+  This script checks merkleRoot against the inputs, not the tree. Before signing, run
+    node scripts/release/check-merkle.mjs <published merkle.json>   and require PASS.
+  
+  === Etherscan: each must show Exact Match, never Similar Match ===
+  forge verify-contract 0xa84fB7949d8d1778a6c253d7De1e4bB35E6984dD src/PackedDescriptorV2.sol:PackedDescriptorV2 --chain mainnet --watch --constructor-args 0x000000000000000000000000599bbe465d2b6479a20ffff11e9846e4bb070713000000000000000000000000d0d6fbca4a4cb6d9bdcf5d073a4be07d0a9e5a170000000000000000000000008be5a2802aa1a67d59c7dc0990f73b4708f80d0d
+  forge verify-contract 0x18d68e939bc89a4eE5Ab33008E830D6798E0C142 src/RendererV2.sol:RendererV2 --chain mainnet --watch --constructor-args 0x0000000000000000000000002dae0ea838dcae82150268c550df163a7eff4878000000000000000000000000a84fb7949d8d1778a6c253d7de1e4bb35e6984dd
+  forge verify-contract 0xce5D7f00eB7759C03973b785A9b46ca76B507885 src/RewardsDistributor.sol:RewardsDistributor --chain mainnet --watch --constructor-args 0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41000000000000000000000000000000000000000000000000a7382cda2dfcc7e4000000000000000000000000fc722228615a5ab06cbd390d5862305d0c93d9f9000000000000000000000000000000000000000000000001862dbdfd15f87d140000000000000000000000006df748fd1d9154ffaea6f2f59d369ccacc1c9f2c00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000d0167a823c6619d430b1a96ad85b888bcf97c37
+  forge verify-contract 0x49e629252049Df49E355C8Bc977c44186D9AF395 src/ExpansionPunksOnchainV2.sol:ExpansionPunksOnchainV2 --chain mainnet --watch --constructor-args 0x00000000000000000000000018d68e939bc89a4ee5ab33008e830d6798e0c1420000000000000000000000000d0167a823c6619d430b1a96ad85b888bcf97c37000000000000000000000000ce5d7f00eb7759c03973b785a9b46ca76b507885ba8bcf599ca8acabf1959fbed12a83704dc1ab72a6a0bd9f79dcd929012ddb22

@@ -1,0 +1,18 @@
+{
+  "_doc": "Non-beneficial-owner addresses for the ownership-timeline builder. behavior: 'sentinel' = mint/burn zero address; 'passthrough' = marketplace/escrow/lending/vault contract that holds tokens without being a real owner (its holding intervals are excluded from tokenDaysHeld and adjacent hops are collapsed). This is a STARTER list of well-known mainnet infra; build_timeline.py also auto-flags any holder address that has contract code at the snapshot block so unknown holders can be reviewed and added here. Addresses are lowercased.",
+  "addresses": {
+    "0x0000000000000000000000000000000000000000": { "label": "null (mint/burn)", "behavior": "sentinel" },
+
+    "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b": { "label": "OpenSea: Wyvern Exchange v1", "behavior": "passthrough" },
+    "0x7f268357a8c2552623316e2562d90e642bb538e5": { "label": "OpenSea: Wyvern Exchange v2", "behavior": "passthrough" },
+    "0x00000000006c3852cbef3e08e8df289169ede581": { "label": "Seaport 1.1", "behavior": "passthrough" },
+    "0x00000000000001ad428e4906ae43d8f9852d0dd6": { "label": "Seaport 1.4", "behavior": "passthrough" },
+    "0x00000000000000adc04c56bf30ac9d3c0aaf14dc": { "label": "Seaport 1.5", "behavior": "passthrough" },
+    "0x0000000000000068f116a894984e2db1123eb395": { "label": "Seaport 1.6", "behavior": "passthrough" },
+
+    "0x000000000000ad05ccc4f10045630fb830b95127": { "label": "Blur.io: Marketplace", "behavior": "passthrough" },
+    "0x29469395eaf6f95920e59f858042f0e28d98a20b": { "label": "Blur: Blend (lending)", "behavior": "passthrough" },
+
+    "0x1a84cb84603d045efc7c09c03c4a179145094927": { "label": "NFTX: xPUNK vault", "behavior": "passthrough" }
+  }
+}

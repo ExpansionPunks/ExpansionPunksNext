@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "chainId": "1",
+  "createdAt": 1793995200000,
+  "meta": {
+    "name": "CON-04: revoke CoW USDC allowance",
+    "description": "Set the treasury Safe's USDC allowance to the CoW GPv2 Vault Relayer to zero after consolidation.",
+    "createdFromSafeAddress": "0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c"
+  },
+  "transactions": [
+    {
+      "to": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "value": "0",
+      "data": "0x095ea7b3000000000000000000000000c92e8bdf79f0507f65a392b0ab4667716bfe01100000000000000000000000000000000000000000000000000000000000000000",
+      "contractMethod": null,
+      "contractInputsValues": null
+    }
+  ]
+}

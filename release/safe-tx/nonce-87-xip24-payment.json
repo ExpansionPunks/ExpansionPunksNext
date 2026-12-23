@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "chainId": "1",
+  "createdAt": 1797926400000,
+  "meta": {
+    "name": "Nonce 87: XIP 24 development payment, first 5 ETH milestone",
+    "description": "5 ETH to floar.eth (first milestone; the second 5 ETH follows after the support window) (0x6D8d...0012). Expected safeTxHash at nonce 87: 0x41df7347862e0f67f6bde8c42b4660804113600ecc02c250655e16f4f5673169"
+  },
+  "transactions": [
+    {
+      "to": "0x6D8dEC3fD68D94a7189A98346EA52B4D32e00012",
+      "value": "5000000000000000000",
+      "data": null,
+      "contractMethod": null,
+      "contractInputsValues": null
+    }
+  ]
+}

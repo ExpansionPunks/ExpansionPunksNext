@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "description": "Node dependencies for scripts/rewards/build-merkle.mjs and scripts/fork/build-census.mjs",
+  "dependencies": {
+    "keccak256": "1.0.6",
+    "merkletreejs": "0.6.0",
+    "viem": "2.55.0"
+  }
+}

@@ -1,0 +1,1202 @@
+{
+  "description": "Batch-to-trait lookup table for Solidity",
+  "totalEntries": 199,
+  "bytesLength": 398,
+  "solidityHex": "0x0500050105020503050405050506050705080509050a050b050c050d050e050f05100511051205130300000000010002051405150400030106000516051703020601051805190401090008000303030403050a00051a0003051b051c020003060307051d040204030602040409010308051e0405051f03090603052000040406080100050521052205230524010004070408030a07000409040a052505260527052805290802052a030b052b0604052c030c0101040b052d0902030d06050102052e052f0530053105320533053405350803030e030f053605370006031000070008000905380539040c03110606053a053b03120607053c053d040d090308040313031403150a01053e000a053f05400201031603170541040e040f0608041009040318054204110543031906090544000b04120805000c0545054605470548010304130414031a041504160549054a054b054c054d0806054e031b054f060a0550031c0104041705510905031d060b0105055205530554055505560557055805590807031e031f055a055b000d",
+  "entries": [
+    {
+      "globalIndex": 0,
+      "filename": "f-clownhairgreen.png",
+      "batchId": 5,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 1,
+      "filename": "f-crazyhair.png",
+      "batchId": 5,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 2,
+      "filename": "f-frumpyhair.png",
+      "batchId": 5,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 3,
+      "filename": "f-headband.png",
+      "batchId": 5,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 4,
+      "filename": "f-wildhair.png",
+      "batchId": 5,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 5,
+      "filename": "m-clownhairgreen.png",
+      "batchId": 5,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 6,
+      "filename": "m-crazyhair.png",
+      "batchId": 5,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 7,
+      "filename": "m-frumpyhair.png",
+      "batchId": 5,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 8,
+      "filename": "m-headband.png",
+      "batchId": 5,
+      "localIndex": 8
+    },
+    {
+      "globalIndex": 9,
+      "filename": "m-wildhair.png",
+      "batchId": 5,
+      "localIndex": 9
+    },
+    {
+      "globalIndex": 10,
+      "filename": "nbf-clownhairgreen.png",
+      "batchId": 5,
+      "localIndex": 10
+    },
+    {
+      "globalIndex": 11,
+      "filename": "nbf-crazyhair.png",
+      "batchId": 5,
+      "localIndex": 11
+    },
+    {
+      "globalIndex": 12,
+      "filename": "nbf-frumpyhair.png",
+      "batchId": 5,
+      "localIndex": 12
+    },
+    {
+      "globalIndex": 13,
+      "filename": "nbf-headband.png",
+      "batchId": 5,
+      "localIndex": 13
+    },
+    {
+      "globalIndex": 14,
+      "filename": "nbf-wildhair.png",
+      "batchId": 5,
+      "localIndex": 14
+    },
+    {
+      "globalIndex": 15,
+      "filename": "nbm-clownhairgreen.png",
+      "batchId": 5,
+      "localIndex": 15
+    },
+    {
+      "globalIndex": 16,
+      "filename": "nbm-crazyhair.png",
+      "batchId": 5,
+      "localIndex": 16
+    },
+    {
+      "globalIndex": 17,
+      "filename": "nbm-frumpyhair.png",
+      "batchId": 5,
+      "localIndex": 17
+    },
+    {
+      "globalIndex": 18,
+      "filename": "nbm-headband.png",
+      "batchId": 5,
+      "localIndex": 18
+    },
+    {
+      "globalIndex": 19,
+      "filename": "nbm-wildhair.png",
+      "batchId": 5,
+      "localIndex": 19
+    },
+    {
+      "globalIndex": 20,
+      "filename": "uf-3dglasses.png",
+      "batchId": 3,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 21,
+      "filename": "uf-albino.png",
+      "batchId": 0,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 22,
+      "filename": "uf-alien.png",
+      "batchId": 0,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 23,
+      "filename": "uf-ape.png",
+      "batchId": 0,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 24,
+      "filename": "uf-bandana.png",
+      "batchId": 5,
+      "localIndex": 20
+    },
+    {
+      "globalIndex": 25,
+      "filename": "uf-beanie.png",
+      "batchId": 5,
+      "localIndex": 21
+    },
+    {
+      "globalIndex": 26,
+      "filename": "uf-bigbeard.png",
+      "batchId": 4,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 27,
+      "filename": "uf-bigshades.png",
+      "batchId": 3,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 28,
+      "filename": "uf-blacklipstick.png",
+      "batchId": 6,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 29,
+      "filename": "uf-blondebob.png",
+      "batchId": 5,
+      "localIndex": 22
+    },
+    {
+      "globalIndex": 30,
+      "filename": "uf-blondeshort.png",
+      "batchId": 5,
+      "localIndex": 23
+    },
+    {
+      "globalIndex": 31,
+      "filename": "uf-blueeyeshadow.png",
+      "batchId": 3,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 32,
+      "filename": "uf-buckteeth.png",
+      "batchId": 6,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 33,
+      "filename": "uf-cap.png",
+      "batchId": 5,
+      "localIndex": 24
+    },
+    {
+      "globalIndex": 34,
+      "filename": "uf-capforward.png",
+      "batchId": 5,
+      "localIndex": 25
+    },
+    {
+      "globalIndex": 35,
+      "filename": "uf-chinstrap.png",
+      "batchId": 4,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 36,
+      "filename": "uf-choker.png",
+      "batchId": 9,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 37,
+      "filename": "uf-cigarette.png",
+      "batchId": 8,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 38,
+      "filename": "uf-classicshades.png",
+      "batchId": 3,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 39,
+      "filename": "uf-clowneyesblue.png",
+      "batchId": 3,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 40,
+      "filename": "uf-clowneyesgreen.png",
+      "batchId": 3,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 41,
+      "filename": "uf-clownnose.png",
+      "batchId": 10,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 42,
+      "filename": "uf-cowboyhat.png",
+      "batchId": 5,
+      "localIndex": 26
+    },
+    {
+      "globalIndex": 43,
+      "filename": "uf-dark.png",
+      "batchId": 0,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 44,
+      "filename": "uf-darkhair.png",
+      "batchId": 5,
+      "localIndex": 27
+    },
+    {
+      "globalIndex": 45,
+      "filename": "uf-do-rag.png",
+      "batchId": 5,
+      "localIndex": 28
+    },
+    {
+      "globalIndex": 46,
+      "filename": "uf-earring.png",
+      "batchId": 2,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 47,
+      "filename": "uf-eyemask.png",
+      "batchId": 3,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 48,
+      "filename": "uf-eyepatch.png",
+      "batchId": 3,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 49,
+      "filename": "uf-fedora.png",
+      "batchId": 5,
+      "localIndex": 29
+    },
+    {
+      "globalIndex": 50,
+      "filename": "uf-frontbeard.png",
+      "batchId": 4,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 51,
+      "filename": "uf-frontbearddark.png",
+      "batchId": 4,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 52,
+      "filename": "uf-frown.png",
+      "batchId": 6,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 53,
+      "filename": "uf-goat.png",
+      "batchId": 4,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 54,
+      "filename": "uf-goldchain.png",
+      "batchId": 9,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 55,
+      "filename": "uf-greeneyeshadow.png",
+      "batchId": 3,
+      "localIndex": 8
+    },
+    {
+      "globalIndex": 56,
+      "filename": "uf-halfshaved.png",
+      "batchId": 5,
+      "localIndex": 30
+    },
+    {
+      "globalIndex": 57,
+      "filename": "uf-handlebars.png",
+      "batchId": 4,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 58,
+      "filename": "uf-hoodie.png",
+      "batchId": 5,
+      "localIndex": 31
+    },
+    {
+      "globalIndex": 59,
+      "filename": "uf-hornedrimglasses.png",
+      "batchId": 3,
+      "localIndex": 9
+    },
+    {
+      "globalIndex": 60,
+      "filename": "uf-hotlipstick.png",
+      "batchId": 6,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 61,
+      "filename": "uf-knittedcap.png",
+      "batchId": 5,
+      "localIndex": 32
+    },
+    {
+      "globalIndex": 62,
+      "filename": "uf-light.png",
+      "batchId": 0,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 63,
+      "filename": "uf-luxuriousbeard.png",
+      "batchId": 4,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 64,
+      "filename": "uf-medicalmask.png",
+      "batchId": 8,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 65,
+      "filename": "uf-medium.png",
+      "batchId": 0,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 66,
+      "filename": "uf-messyhair.png",
+      "batchId": 5,
+      "localIndex": 33
+    },
+    {
+      "globalIndex": 67,
+      "filename": "uf-mohawk.png",
+      "batchId": 5,
+      "localIndex": 34
+    },
+    {
+      "globalIndex": 68,
+      "filename": "uf-mohawkdark.png",
+      "batchId": 5,
+      "localIndex": 35
+    },
+    {
+      "globalIndex": 69,
+      "filename": "uf-mohawkthin.png",
+      "batchId": 5,
+      "localIndex": 36
+    },
+    {
+      "globalIndex": 70,
+      "filename": "uf-mole.png",
+      "batchId": 1,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 71,
+      "filename": "uf-mustache.png",
+      "batchId": 4,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 72,
+      "filename": "uf-muttonchops.png",
+      "batchId": 4,
+      "localIndex": 8
+    },
+    {
+      "globalIndex": 73,
+      "filename": "uf-nerdglasses.png",
+      "batchId": 3,
+      "localIndex": 10
+    },
+    {
+      "globalIndex": 74,
+      "filename": "uf-nomouth.png",
+      "batchId": 7,
+      "localIndex": 0
+    },
+    {
+      "globalIndex": 75,
+      "filename": "uf-normalbeard.png",
+      "batchId": 4,
+      "localIndex": 9
+    },
+    {
+      "globalIndex": 76,
+      "filename": "uf-normalbeardblack.png",
+      "batchId": 4,
+      "localIndex": 10
+    },
+    {
+      "globalIndex": 77,
+      "filename": "uf-orangeside.png",
+      "batchId": 5,
+      "localIndex": 37
+    },
+    {
+      "globalIndex": 78,
+      "filename": "uf-peakspike.png",
+      "batchId": 5,
+      "localIndex": 38
+    },
+    {
+      "globalIndex": 79,
+      "filename": "uf-pigtails.png",
+      "batchId": 5,
+      "localIndex": 39
+    },
+    {
+      "globalIndex": 80,
+      "filename": "uf-pilothelmet.png",
+      "batchId": 5,
+      "localIndex": 40
+    },
+    {
+      "globalIndex": 81,
+      "filename": "uf-pinkwithhat.png",
+      "batchId": 5,
+      "localIndex": 41
+    },
+    {
+      "globalIndex": 82,
+      "filename": "uf-pipe.png",
+      "batchId": 8,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 83,
+      "filename": "uf-policecap.png",
+      "batchId": 5,
+      "localIndex": 42
+    },
+    {
+      "globalIndex": 84,
+      "filename": "uf-purpleeyeshadow.png",
+      "batchId": 3,
+      "localIndex": 11
+    },
+    {
+      "globalIndex": 85,
+      "filename": "uf-purplehair.png",
+      "batchId": 5,
+      "localIndex": 43
+    },
+    {
+      "globalIndex": 86,
+      "filename": "uf-purplelipstick.png",
+      "batchId": 6,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 87,
+      "filename": "uf-redmohawk.png",
+      "batchId": 5,
+      "localIndex": 44
+    },
+    {
+      "globalIndex": 88,
+      "filename": "uf-regularshades.png",
+      "batchId": 3,
+      "localIndex": 12
+    },
+    {
+      "globalIndex": 89,
+      "filename": "uf-rosycheeks.png",
+      "batchId": 1,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 90,
+      "filename": "uf-shadowbeard.png",
+      "batchId": 4,
+      "localIndex": 11
+    },
+    {
+      "globalIndex": 91,
+      "filename": "uf-shavedhead.png",
+      "batchId": 5,
+      "localIndex": 45
+    },
+    {
+      "globalIndex": 92,
+      "filename": "uf-silverchain.png",
+      "batchId": 9,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 93,
+      "filename": "uf-smallshades.png",
+      "batchId": 3,
+      "localIndex": 13
+    },
+    {
+      "globalIndex": 94,
+      "filename": "uf-smile.png",
+      "batchId": 6,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 95,
+      "filename": "uf-spots.png",
+      "batchId": 1,
+      "localIndex": 2
+    },
+    {
+      "globalIndex": 96,
+      "filename": "uf-straighthair.png",
+      "batchId": 5,
+      "localIndex": 46
+    },
+    {
+      "globalIndex": 97,
+      "filename": "uf-straighthairblonde.png",
+      "batchId": 5,
+      "localIndex": 47
+    },
+    {
+      "globalIndex": 98,
+      "filename": "uf-straighthairdark.png",
+      "batchId": 5,
+      "localIndex": 48
+    },
+    {
+      "globalIndex": 99,
+      "filename": "uf-stringyhair.png",
+      "batchId": 5,
+      "localIndex": 49
+    },
+    {
+      "globalIndex": 100,
+      "filename": "uf-tasslehat.png",
+      "batchId": 5,
+      "localIndex": 50
+    },
+    {
+      "globalIndex": 101,
+      "filename": "uf-tiara.png",
+      "batchId": 5,
+      "localIndex": 51
+    },
+    {
+      "globalIndex": 102,
+      "filename": "uf-tophat.png",
+      "batchId": 5,
+      "localIndex": 52
+    },
+    {
+      "globalIndex": 103,
+      "filename": "uf-vampirehair.png",
+      "batchId": 5,
+      "localIndex": 53
+    },
+    {
+      "globalIndex": 104,
+      "filename": "uf-vape.png",
+      "batchId": 8,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 105,
+      "filename": "uf-vr.png",
+      "batchId": 3,
+      "localIndex": 14
+    },
+    {
+      "globalIndex": 106,
+      "filename": "uf-weldinggoggles.png",
+      "batchId": 3,
+      "localIndex": 15
+    },
+    {
+      "globalIndex": 107,
+      "filename": "uf-wildblonde.png",
+      "batchId": 5,
+      "localIndex": 54
+    },
+    {
+      "globalIndex": 108,
+      "filename": "uf-wildwhitehair.png",
+      "batchId": 5,
+      "localIndex": 55
+    },
+    {
+      "globalIndex": 109,
+      "filename": "uf-zombie.png",
+      "batchId": 0,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 110,
+      "filename": "um-3dglasses.png",
+      "batchId": 3,
+      "localIndex": 16
+    },
+    {
+      "globalIndex": 111,
+      "filename": "um-albino.png",
+      "batchId": 0,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 112,
+      "filename": "um-alien.png",
+      "batchId": 0,
+      "localIndex": 8
+    },
+    {
+      "globalIndex": 113,
+      "filename": "um-ape.png",
+      "batchId": 0,
+      "localIndex": 9
+    },
+    {
+      "globalIndex": 114,
+      "filename": "um-bandana.png",
+      "batchId": 5,
+      "localIndex": 56
+    },
+    {
+      "globalIndex": 115,
+      "filename": "um-beanie.png",
+      "batchId": 5,
+      "localIndex": 57
+    },
+    {
+      "globalIndex": 116,
+      "filename": "um-bigbeard.png",
+      "batchId": 4,
+      "localIndex": 12
+    },
+    {
+      "globalIndex": 117,
+      "filename": "um-bigshades.png",
+      "batchId": 3,
+      "localIndex": 17
+    },
+    {
+      "globalIndex": 118,
+      "filename": "um-blacklipstick.png",
+      "batchId": 6,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 119,
+      "filename": "um-blondebob.png",
+      "batchId": 5,
+      "localIndex": 58
+    },
+    {
+      "globalIndex": 120,
+      "filename": "um-blondeshort.png",
+      "batchId": 5,
+      "localIndex": 59
+    },
+    {
+      "globalIndex": 121,
+      "filename": "um-blueeyeshadow.png",
+      "batchId": 3,
+      "localIndex": 18
+    },
+    {
+      "globalIndex": 122,
+      "filename": "um-buckteeth.png",
+      "batchId": 6,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 123,
+      "filename": "um-cap.png",
+      "batchId": 5,
+      "localIndex": 60
+    },
+    {
+      "globalIndex": 124,
+      "filename": "um-capforward.png",
+      "batchId": 5,
+      "localIndex": 61
+    },
+    {
+      "globalIndex": 125,
+      "filename": "um-chinstrap.png",
+      "batchId": 4,
+      "localIndex": 13
+    },
+    {
+      "globalIndex": 126,
+      "filename": "um-choker.png",
+      "batchId": 9,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 127,
+      "filename": "um-cigarette.png",
+      "batchId": 8,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 128,
+      "filename": "um-classicshades.png",
+      "batchId": 3,
+      "localIndex": 19
+    },
+    {
+      "globalIndex": 129,
+      "filename": "um-clowneyesblue.png",
+      "batchId": 3,
+      "localIndex": 20
+    },
+    {
+      "globalIndex": 130,
+      "filename": "um-clowneyesgreen.png",
+      "batchId": 3,
+      "localIndex": 21
+    },
+    {
+      "globalIndex": 131,
+      "filename": "um-clownnose.png",
+      "batchId": 10,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 132,
+      "filename": "um-cowboyhat.png",
+      "batchId": 5,
+      "localIndex": 62
+    },
+    {
+      "globalIndex": 133,
+      "filename": "um-dark.png",
+      "batchId": 0,
+      "localIndex": 10
+    },
+    {
+      "globalIndex": 134,
+      "filename": "um-darkhair.png",
+      "batchId": 5,
+      "localIndex": 63
+    },
+    {
+      "globalIndex": 135,
+      "filename": "um-do-rag.png",
+      "batchId": 5,
+      "localIndex": 64
+    },
+    {
+      "globalIndex": 136,
+      "filename": "um-earring.png",
+      "batchId": 2,
+      "localIndex": 1
+    },
+    {
+      "globalIndex": 137,
+      "filename": "um-eyemask.png",
+      "batchId": 3,
+      "localIndex": 22
+    },
+    {
+      "globalIndex": 138,
+      "filename": "um-eyepatch.png",
+      "batchId": 3,
+      "localIndex": 23
+    },
+    {
+      "globalIndex": 139,
+      "filename": "um-fedora.png",
+      "batchId": 5,
+      "localIndex": 65
+    },
+    {
+      "globalIndex": 140,
+      "filename": "um-frontbeard.png",
+      "batchId": 4,
+      "localIndex": 14
+    },
+    {
+      "globalIndex": 141,
+      "filename": "um-frontbearddark.png",
+      "batchId": 4,
+      "localIndex": 15
+    },
+    {
+      "globalIndex": 142,
+      "filename": "um-frown.png",
+      "batchId": 6,
+      "localIndex": 8
+    },
+    {
+      "globalIndex": 143,
+      "filename": "um-goat.png",
+      "batchId": 4,
+      "localIndex": 16
+    },
+    {
+      "globalIndex": 144,
+      "filename": "um-goldchain.png",
+      "batchId": 9,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 145,
+      "filename": "um-greeneyeshadow.png",
+      "batchId": 3,
+      "localIndex": 24
+    },
+    {
+      "globalIndex": 146,
+      "filename": "um-halfshaved.png",
+      "batchId": 5,
+      "localIndex": 66
+    },
+    {
+      "globalIndex": 147,
+      "filename": "um-handlebars.png",
+      "batchId": 4,
+      "localIndex": 17
+    },
+    {
+      "globalIndex": 148,
+      "filename": "um-hoodie.png",
+      "batchId": 5,
+      "localIndex": 67
+    },
+    {
+      "globalIndex": 149,
+      "filename": "um-hornedrimglasses.png",
+      "batchId": 3,
+      "localIndex": 25
+    },
+    {
+      "globalIndex": 150,
+      "filename": "um-hotlipstick.png",
+      "batchId": 6,
+      "localIndex": 9
+    },
+    {
+      "globalIndex": 151,
+      "filename": "um-knittedcap.png",
+      "batchId": 5,
+      "localIndex": 68
+    },
+    {
+      "globalIndex": 152,
+      "filename": "um-light.png",
+      "batchId": 0,
+      "localIndex": 11
+    },
+    {
+      "globalIndex": 153,
+      "filename": "um-luxuriousbeard.png",
+      "batchId": 4,
+      "localIndex": 18
+    },
+    {
+      "globalIndex": 154,
+      "filename": "um-medicalmask.png",
+      "batchId": 8,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 155,
+      "filename": "um-medium.png",
+      "batchId": 0,
+      "localIndex": 12
+    },
+    {
+      "globalIndex": 156,
+      "filename": "um-messyhair.png",
+      "batchId": 5,
+      "localIndex": 69
+    },
+    {
+      "globalIndex": 157,
+      "filename": "um-mohawk.png",
+      "batchId": 5,
+      "localIndex": 70
+    },
+    {
+      "globalIndex": 158,
+      "filename": "um-mohawkdark.png",
+      "batchId": 5,
+      "localIndex": 71
+    },
+    {
+      "globalIndex": 159,
+      "filename": "um-mohawkthin.png",
+      "batchId": 5,
+      "localIndex": 72
+    },
+    {
+      "globalIndex": 160,
+      "filename": "um-mole.png",
+      "batchId": 1,
+      "localIndex": 3
+    },
+    {
+      "globalIndex": 161,
+      "filename": "um-mustache.png",
+      "batchId": 4,
+      "localIndex": 19
+    },
+    {
+      "globalIndex": 162,
+      "filename": "um-muttonchops.png",
+      "batchId": 4,
+      "localIndex": 20
+    },
+    {
+      "globalIndex": 163,
+      "filename": "um-nerdglasses.png",
+      "batchId": 3,
+      "localIndex": 26
+    },
+    {
+      "globalIndex": 164,
+      "filename": "um-normalbeard.png",
+      "batchId": 4,
+      "localIndex": 21
+    },
+    {
+      "globalIndex": 165,
+      "filename": "um-normalbeardblack.png",
+      "batchId": 4,
+      "localIndex": 22
+    },
+    {
+      "globalIndex": 166,
+      "filename": "um-orangeside.png",
+      "batchId": 5,
+      "localIndex": 73
+    },
+    {
+      "globalIndex": 167,
+      "filename": "um-peakspike.png",
+      "batchId": 5,
+      "localIndex": 74
+    },
+    {
+      "globalIndex": 168,
+      "filename": "um-pigtails.png",
+      "batchId": 5,
+      "localIndex": 75
+    },
+    {
+      "globalIndex": 169,
+      "filename": "um-pilothelmet.png",
+      "batchId": 5,
+      "localIndex": 76
+    },
+    {
+      "globalIndex": 170,
+      "filename": "um-pinkwithhat.png",
+      "batchId": 5,
+      "localIndex": 77
+    },
+    {
+      "globalIndex": 171,
+      "filename": "um-pipe.png",
+      "batchId": 8,
+      "localIndex": 6
+    },
+    {
+      "globalIndex": 172,
+      "filename": "um-policecap.png",
+      "batchId": 5,
+      "localIndex": 78
+    },
+    {
+      "globalIndex": 173,
+      "filename": "um-purpleeyeshadow.png",
+      "batchId": 3,
+      "localIndex": 27
+    },
+    {
+      "globalIndex": 174,
+      "filename": "um-purplehair.png",
+      "batchId": 5,
+      "localIndex": 79
+    },
+    {
+      "globalIndex": 175,
+      "filename": "um-purplelipstick.png",
+      "batchId": 6,
+      "localIndex": 10
+    },
+    {
+      "globalIndex": 176,
+      "filename": "um-redmohawk.png",
+      "batchId": 5,
+      "localIndex": 80
+    },
+    {
+      "globalIndex": 177,
+      "filename": "um-regularshades.png",
+      "batchId": 3,
+      "localIndex": 28
+    },
+    {
+      "globalIndex": 178,
+      "filename": "um-rosycheeks.png",
+      "batchId": 1,
+      "localIndex": 4
+    },
+    {
+      "globalIndex": 179,
+      "filename": "um-shadowbeard.png",
+      "batchId": 4,
+      "localIndex": 23
+    },
+    {
+      "globalIndex": 180,
+      "filename": "um-shavedhead.png",
+      "batchId": 5,
+      "localIndex": 81
+    },
+    {
+      "globalIndex": 181,
+      "filename": "um-silverchain.png",
+      "batchId": 9,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 182,
+      "filename": "um-smallshades.png",
+      "batchId": 3,
+      "localIndex": 29
+    },
+    {
+      "globalIndex": 183,
+      "filename": "um-smile.png",
+      "batchId": 6,
+      "localIndex": 11
+    },
+    {
+      "globalIndex": 184,
+      "filename": "um-spots.png",
+      "batchId": 1,
+      "localIndex": 5
+    },
+    {
+      "globalIndex": 185,
+      "filename": "um-straighthair.png",
+      "batchId": 5,
+      "localIndex": 82
+    },
+    {
+      "globalIndex": 186,
+      "filename": "um-straighthairblonde.png",
+      "batchId": 5,
+      "localIndex": 83
+    },
+    {
+      "globalIndex": 187,
+      "filename": "um-straighthairdark.png",
+      "batchId": 5,
+      "localIndex": 84
+    },
+    {
+      "globalIndex": 188,
+      "filename": "um-stringyhair.png",
+      "batchId": 5,
+      "localIndex": 85
+    },
+    {
+      "globalIndex": 189,
+      "filename": "um-tasslehat.png",
+      "batchId": 5,
+      "localIndex": 86
+    },
+    {
+      "globalIndex": 190,
+      "filename": "um-tiara.png",
+      "batchId": 5,
+      "localIndex": 87
+    },
+    {
+      "globalIndex": 191,
+      "filename": "um-tophat.png",
+      "batchId": 5,
+      "localIndex": 88
+    },
+    {
+      "globalIndex": 192,
+      "filename": "um-vampirehair.png",
+      "batchId": 5,
+      "localIndex": 89
+    },
+    {
+      "globalIndex": 193,
+      "filename": "um-vape.png",
+      "batchId": 8,
+      "localIndex": 7
+    },
+    {
+      "globalIndex": 194,
+      "filename": "um-vr.png",
+      "batchId": 3,
+      "localIndex": 30
+    },
+    {
+      "globalIndex": 195,
+      "filename": "um-weldinggoggles.png",
+      "batchId": 3,
+      "localIndex": 31
+    },
+    {
+      "globalIndex": 196,
+      "filename": "um-wildblonde.png",
+      "batchId": 5,
+      "localIndex": 90
+    },
+    {
+      "globalIndex": 197,
+      "filename": "um-wildwhitehair.png",
+      "batchId": 5,
+      "localIndex": 91
+    },
+    {
+      "globalIndex": 198,
+      "filename": "um-zombie.png",
+      "batchId": 0,
+      "localIndex": 13
+    }
+  ]
+}

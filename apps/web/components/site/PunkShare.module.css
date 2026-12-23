@@ -1,0 +1,44 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-6) var(--s-24);
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+.row a,
+.row button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  gap: var(--s-6);
+}
+
+.row select,
+.manual input {
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  min-height: 36px;
+  background: var(--paper);
+  color: var(--ink);
+  border: var(--rule);
+  border-radius: 0;
+  padding-inline: var(--s-6);
+}
+
+.manual {
+  display: grid;
+  flex-basis: 100%;
+  min-width: 0;
+  gap: var(--s-6);
+}
+
+.manual input {
+  min-width: 0;
+  width: 100%;
+}
+
+@media print {
+  .row { display: none; }
+}

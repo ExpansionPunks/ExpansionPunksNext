@@ -1,0 +1,184 @@
+{
+  "schema": "xpunks-participation-preview/1",
+  "provisional": false,
+  "variant": "final",
+  "generatedAt": "2026-12-04T20:07:02+00:00",
+  "chainId": 1,
+  "snapshot": {
+    "block": 25529960,
+    "blockHash": "0xa6f8db355e7e0dfd8e72f2799f04d3d16144385e36da75b0de6728294194c211",
+    "timestamp": 1784020991,
+    "iso": "2026-07-14T09:23:11Z"
+  },
+  "rubric": {
+    "name": "Balanced participation",
+    "version": "1.0.0",
+    "sha256": "sha256:c47ec23129990f0d36566d43532b5c2c7b7b3a0f8f9a7615e4d39394afcfef04",
+    "exclusionsSha256": "sha256:3a4feafd8d6c436758ae7b35cd47a8794ee4647bb5b1da8ecb9be38a03514b54",
+    "publishedCutoffBlock": 25529960
+  },
+  "treasury": {
+    "source": "Treasury Safe 0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c read at block 26357918",
+    "block": 26357918,
+    "blockTimestamp": "2026-11-06T19:31:35Z",
+    "assetsWei": {
+      "ETH": "50164767062052652280"
+    },
+    "coreLiquidWei": "50164767062052652280",
+    "note": "Post-consolidation SNAP-01 native ETH balance (WETH and USDC are 0). BLURPOOL was withdrawn and included; legacy-contract ETH is not included."
+  },
+  "pools": {
+    "tallyWei": "40164767062052652280",
+    "baseWei": "16065906824821060912",
+    "participationTotalWei": "12049430118615795684",
+    "fundingTargetWei": "28115336943436856596",
+    "basePerPunkWei": "1606590682482106"
+  },
+  "minPayoutWei": "2000000000000000",
+  "recipientCount": 3016,
+  "scoredWalletCount": 5049,
+  "merkleRoot": "0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41",
+  "inputs": {
+    "transfers": "sha256:8c96f8a5bd8e6e31ae3775cc5b83152848aadfbfff0e538161321d9972fc2938",
+    "votes": "sha256:34a9322fc84684f07221a3d95fd99fe35eed694e3fd3d664e1df73cc32f84d42",
+    "proposals": "sha256:da0e36a73b4ec94de0c63a2e6c5e365516e224f001e882d1441c2844ab4078ce",
+    "walletMetrics": "sha256:7a7dc578970584b75b95f6eff48ac96e3a747560f3e9d80c057daf05f2f74e59",
+    "allocations": "sha256:4aef2663bd41eb0172440f46b4561c21c953be818c25f42199c888f6f31c79e1",
+    "merkle": "sha256:6aece3804f947a7f4e59d8ef209ed23287e1a7273e3cb2be730db77018e069a0"
+  },
+  "selfChecks": {
+    "allocationsPoolEqualsParticipationTotal": true,
+    "allocationsSumEqualsParticipationTotal": true,
+    "merkleLeafSumEqualsParticipationTotal": true,
+    "merklePoolEqualsParticipationTotal": true,
+    "merkleLeavesMatchAllocations": true,
+    "merkleChainIdIsMainnet": true,
+    "noLeafBelowFloor": true,
+    "basePerPunkMatchesContract": true,
+    "scoresSnapshotMatchesCursor": true
+  },
+  "lookup": {
+    "sharded": true,
+    "keyChars": 1,
+    "path": "shards/{c}.json",
+    "c": "address.toLowerCase()[2] (first hex digit after 0x)",
+    "shardBytes": {
+      "0": 25305,
+      "1": 23871,
+      "2": 23714,
+      "3": 23424,
+      "4": 25331,
+      "5": 25598,
+      "6": 23856,
+      "7": 24223,
+      "8": 23075,
+      "9": 23533,
+      "a": 22959,
+      "b": 25366,
+      "c": 24660,
+      "d": 24459,
+      "e": 24659,
+      "f": 25682
+    }
+  },
+  "walletFields": [
+    "participationWei",
+    "loyaltyPoints",
+    "governancePoints",
+    "overlapPoints",
+    "ruleMask"
+  ],
+  "rules": [
+    {
+      "bit": 0,
+      "id": "minter",
+      "component": "loyalty"
+    },
+    {
+      "bit": 1,
+      "id": "minted_volume",
+      "component": "loyalty"
+    },
+    {
+      "bit": 2,
+      "id": "token_days",
+      "component": "loyalty"
+    },
+    {
+      "bit": 3,
+      "id": "diamond_hand",
+      "component": "loyalty"
+    },
+    {
+      "bit": 4,
+      "id": "held_1y",
+      "component": "loyalty"
+    },
+    {
+      "bit": 5,
+      "id": "held_2y",
+      "component": "loyalty"
+    },
+    {
+      "bit": 6,
+      "id": "held_3y",
+      "component": "loyalty"
+    },
+    {
+      "bit": 7,
+      "id": "since_mint",
+      "component": "loyalty"
+    },
+    {
+      "bit": 8,
+      "id": "held_through_bear",
+      "component": "loyalty"
+    },
+    {
+      "bit": 9,
+      "id": "voted_1",
+      "component": "governance"
+    },
+    {
+      "bit": 10,
+      "id": "voted_3",
+      "component": "governance"
+    },
+    {
+      "bit": 11,
+      "id": "voted_7",
+      "component": "governance"
+    },
+    {
+      "bit": 12,
+      "id": "voted_12",
+      "component": "governance"
+    },
+    {
+      "bit": 13,
+      "id": "vote_rate",
+      "component": "governance"
+    },
+    {
+      "bit": 14,
+      "id": "authored",
+      "component": "governance"
+    },
+    {
+      "bit": 15,
+      "id": "governance_span",
+      "component": "governance"
+    },
+    {
+      "bit": 16,
+      "id": "contentious",
+      "component": "governance"
+    }
+  ],
+  "notes": [
+    "FINAL. These are the amounts in the participation Merkle tree the reward contract is initialized with. Claims open once the treasury funds the contract.",
+    "participationWei '0' means the wallet scored but fell below the minimum payout and was pruned. A wallet absent from its shard has no participation score.",
+    "Base reward is not per wallet. It is basePerPunkWei times the number of punks the wallet itself migrates within 12 months of initialization (D1 in docs/xip-implementation-differences.md). Holding at the snapshot earns nothing by itself.",
+    "Claiming participation requires the wallet to have migrated at least one punk first."
+  ]
+}

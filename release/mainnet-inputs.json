@@ -1,0 +1,25 @@
+{
+  "saltPreimage": "expansion-punks-onchain/mainnet/v2",
+  "merkleRoot": "0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41",
+  "participationTotalWei": "12049430118615795684",
+  "fundingTargetWei": "28115336943436856596",
+  "sweepSafe": {
+    "address": "0xfc722228615A5ab06cBd390D5862305d0C93D9f9",
+    "owners": [
+      "0x6D8dEC3fD68D94a7189A98346EA52B4D32e00012",
+      "0x277ad5d56cB83DBfe5926232495888ABc0710e2F",
+      "0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6",
+      "0xEfb6945AF82A6487c319C326a8EFa319Fd3b8438"
+    ],
+    "threshold": 2,
+    "saltNonce": "0",
+    "chainSpecific": false,
+    "setupToL2": true,
+    "paymentReceiver": "0x5afe7a11e7000000000000000000000000000000",
+    "nonce": 1,
+    "creationTx": "0xc56dcedda7e79c1bd342ab272d37dfadbeeb5d7840dff5f1e2a9e29078716dc2",
+    "creationBlock": 26678704,
+    "testTx": "0x5219537e28bb01c42c0508c9a1933b6100139b4794f7016857794cd829b69bdf",
+    "testBlock": 26678718
+  }
+}

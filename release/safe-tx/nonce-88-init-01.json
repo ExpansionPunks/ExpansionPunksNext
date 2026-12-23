@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "chainId": "1",
+  "createdAt": 1797926400000,
+  "meta": {
+    "name": "Nonce 88: INIT-01 fund and initialize RewardsDistributor",
+    "description": "Sends fundingTarget and calls initialize(token, tokenCodehash). Expected safeTxHash at nonce 88 (after the nonce 87 payment): 0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952. Rerun VerifyMainnet before signing."
+  },
+  "transactions": [
+    {
+      "to": "0xce5D7f00eB7759C03973b785A9b46ca76B507885",
+      "value": "28115336943436856596",
+      "data": "0xbe13f47c00000000000000000000000049e629252049df49e355c8bc977c44186d9af395380b01129a498b606d1552e799baa5865c39bdc2bba8c27b9feadbe7e7ca788e",
+      "contractMethod": null,
+      "contractInputsValues": null
+    }
+  ]
+}

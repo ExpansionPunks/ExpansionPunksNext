@@ -1,0 +1,1202 @@
+{
+  "description": "Per-trait encoding sizes",
+  "totalTraits": 199,
+  "totalRawBytes": 114624,
+  "totalRLEBytes": 13384,
+  "traits": [
+    {
+      "name": "f-clownhairgreen.png",
+      "raw": 576,
+      "rle": 92,
+      "ratio": 0.1597222222222222
+    },
+    {
+      "name": "f-crazyhair.png",
+      "raw": 576,
+      "rle": 134,
+      "ratio": 0.2326388888888889
+    },
+    {
+      "name": "f-frumpyhair.png",
+      "raw": 576,
+      "rle": 114,
+      "ratio": 0.19791666666666666
+    },
+    {
+      "name": "f-headband.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "f-wildhair.png",
+      "raw": 576,
+      "rle": 166,
+      "ratio": 0.2881944444444444
+    },
+    {
+      "name": "m-clownhairgreen.png",
+      "raw": 576,
+      "rle": 86,
+      "ratio": 0.14930555555555555
+    },
+    {
+      "name": "m-crazyhair.png",
+      "raw": 576,
+      "rle": 92,
+      "ratio": 0.1597222222222222
+    },
+    {
+      "name": "m-frumpyhair.png",
+      "raw": 576,
+      "rle": 68,
+      "ratio": 0.11805555555555555
+    },
+    {
+      "name": "m-headband.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "m-wildhair.png",
+      "raw": 576,
+      "rle": 98,
+      "ratio": 0.1701388888888889
+    },
+    {
+      "name": "nbf-clownhairgreen.png",
+      "raw": 576,
+      "rle": 70,
+      "ratio": 0.12152777777777778
+    },
+    {
+      "name": "nbf-crazyhair.png",
+      "raw": 576,
+      "rle": 88,
+      "ratio": 0.1527777777777778
+    },
+    {
+      "name": "nbf-frumpyhair.png",
+      "raw": 576,
+      "rle": 56,
+      "ratio": 0.09722222222222222
+    },
+    {
+      "name": "nbf-headband.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "nbf-wildhair.png",
+      "raw": 576,
+      "rle": 102,
+      "ratio": 0.17708333333333334
+    },
+    {
+      "name": "nbm-clownhairgreen.png",
+      "raw": 576,
+      "rle": 96,
+      "ratio": 0.16666666666666666
+    },
+    {
+      "name": "nbm-crazyhair.png",
+      "raw": 576,
+      "rle": 138,
+      "ratio": 0.23958333333333334
+    },
+    {
+      "name": "nbm-frumpyhair.png",
+      "raw": 576,
+      "rle": 134,
+      "ratio": 0.2326388888888889
+    },
+    {
+      "name": "nbm-headband.png",
+      "raw": 576,
+      "rle": 146,
+      "ratio": 0.2534722222222222
+    },
+    {
+      "name": "nbm-wildhair.png",
+      "raw": 576,
+      "rle": 178,
+      "ratio": 0.3090277777777778
+    },
+    {
+      "name": "uf-3dglasses.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "uf-albino.png",
+      "raw": 576,
+      "rle": 162,
+      "ratio": 0.28125
+    },
+    {
+      "name": "uf-alien.png",
+      "raw": 576,
+      "rle": 180,
+      "ratio": 0.3125
+    },
+    {
+      "name": "uf-ape.png",
+      "raw": 576,
+      "rle": 188,
+      "ratio": 0.3263888888888889
+    },
+    {
+      "name": "uf-bandana.png",
+      "raw": 576,
+      "rle": 66,
+      "ratio": 0.11458333333333333
+    },
+    {
+      "name": "uf-beanie.png",
+      "raw": 576,
+      "rle": 40,
+      "ratio": 0.06944444444444445
+    },
+    {
+      "name": "uf-bigbeard.png",
+      "raw": 576,
+      "rle": 54,
+      "ratio": 0.09375
+    },
+    {
+      "name": "uf-bigshades.png",
+      "raw": 576,
+      "rle": 64,
+      "ratio": 0.1111111111111111
+    },
+    {
+      "name": "uf-blacklipstick.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-blondebob.png",
+      "raw": 576,
+      "rle": 110,
+      "ratio": 0.1909722222222222
+    },
+    {
+      "name": "uf-blondeshort.png",
+      "raw": 576,
+      "rle": 70,
+      "ratio": 0.12152777777777778
+    },
+    {
+      "name": "uf-blueeyeshadow.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-buckteeth.png",
+      "raw": 576,
+      "rle": 16,
+      "ratio": 0.027777777777777776
+    },
+    {
+      "name": "uf-cap.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-capforward.png",
+      "raw": 576,
+      "rle": 44,
+      "ratio": 0.0763888888888889
+    },
+    {
+      "name": "uf-chinstrap.png",
+      "raw": 576,
+      "rle": 58,
+      "ratio": 0.10069444444444445
+    },
+    {
+      "name": "uf-choker.png",
+      "raw": 576,
+      "rle": 16,
+      "ratio": 0.027777777777777776
+    },
+    {
+      "name": "uf-cigarette.png",
+      "raw": 576,
+      "rle": 46,
+      "ratio": 0.0798611111111111
+    },
+    {
+      "name": "uf-classicshades.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-clowneyesblue.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "uf-clowneyesgreen.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "uf-clownnose.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-cowboyhat.png",
+      "raw": 576,
+      "rle": 44,
+      "ratio": 0.0763888888888889
+    },
+    {
+      "name": "uf-dark.png",
+      "raw": 576,
+      "rle": 162,
+      "ratio": 0.28125
+    },
+    {
+      "name": "uf-darkhair.png",
+      "raw": 576,
+      "rle": 98,
+      "ratio": 0.1701388888888889
+    },
+    {
+      "name": "uf-do-rag.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "uf-earring.png",
+      "raw": 576,
+      "rle": 14,
+      "ratio": 0.024305555555555556
+    },
+    {
+      "name": "uf-eyemask.png",
+      "raw": 576,
+      "rle": 40,
+      "ratio": 0.06944444444444445
+    },
+    {
+      "name": "uf-eyepatch.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-fedora.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-frontbeard.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-frontbearddark.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-frown.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-goat.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-goldchain.png",
+      "raw": 576,
+      "rle": 10,
+      "ratio": 0.017361111111111112
+    },
+    {
+      "name": "uf-greeneyeshadow.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-halfshaved.png",
+      "raw": 576,
+      "rle": 70,
+      "ratio": 0.12152777777777778
+    },
+    {
+      "name": "uf-handlebars.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-hoodie.png",
+      "raw": 576,
+      "rle": 266,
+      "ratio": 0.4618055555555556
+    },
+    {
+      "name": "uf-hornedrimglasses.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "uf-hotlipstick.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-knittedcap.png",
+      "raw": 576,
+      "rle": 58,
+      "ratio": 0.10069444444444445
+    },
+    {
+      "name": "uf-light.png",
+      "raw": 576,
+      "rle": 162,
+      "ratio": 0.28125
+    },
+    {
+      "name": "uf-luxuriousbeard.png",
+      "raw": 576,
+      "rle": 40,
+      "ratio": 0.06944444444444445
+    },
+    {
+      "name": "uf-medicalmask.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-medium.png",
+      "raw": 576,
+      "rle": 162,
+      "ratio": 0.28125
+    },
+    {
+      "name": "uf-messyhair.png",
+      "raw": 576,
+      "rle": 60,
+      "ratio": 0.10416666666666667
+    },
+    {
+      "name": "uf-mohawk.png",
+      "raw": 576,
+      "rle": 52,
+      "ratio": 0.09027777777777778
+    },
+    {
+      "name": "uf-mohawkdark.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-mohawkthin.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-mole.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "uf-mustache.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "uf-muttonchops.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-nerdglasses.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-nomouth.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "uf-normalbeard.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-normalbeardblack.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-orangeside.png",
+      "raw": 576,
+      "rle": 94,
+      "ratio": 0.16319444444444445
+    },
+    {
+      "name": "uf-peakspike.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-pigtails.png",
+      "raw": 576,
+      "rle": 92,
+      "ratio": 0.1597222222222222
+    },
+    {
+      "name": "uf-pilothelmet.png",
+      "raw": 576,
+      "rle": 126,
+      "ratio": 0.21875
+    },
+    {
+      "name": "uf-pinkwithhat.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "uf-pipe.png",
+      "raw": 576,
+      "rle": 86,
+      "ratio": 0.14930555555555555
+    },
+    {
+      "name": "uf-policecap.png",
+      "raw": 576,
+      "rle": 68,
+      "ratio": 0.11805555555555555
+    },
+    {
+      "name": "uf-purpleeyeshadow.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-purplehair.png",
+      "raw": 576,
+      "rle": 74,
+      "ratio": 0.1284722222222222
+    },
+    {
+      "name": "uf-purplelipstick.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-redmohawk.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-regularshades.png",
+      "raw": 576,
+      "rle": 24,
+      "ratio": 0.041666666666666664
+    },
+    {
+      "name": "uf-rosycheeks.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "uf-shadowbeard.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-shavedhead.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "uf-silverchain.png",
+      "raw": 576,
+      "rle": 10,
+      "ratio": 0.017361111111111112
+    },
+    {
+      "name": "uf-smallshades.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-smile.png",
+      "raw": 576,
+      "rle": 16,
+      "ratio": 0.027777777777777776
+    },
+    {
+      "name": "uf-spots.png",
+      "raw": 576,
+      "rle": 30,
+      "ratio": 0.052083333333333336
+    },
+    {
+      "name": "uf-straighthair.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "uf-straighthairblonde.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "uf-straighthairdark.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "uf-stringyhair.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "uf-tasslehat.png",
+      "raw": 576,
+      "rle": 262,
+      "ratio": 0.4548611111111111
+    },
+    {
+      "name": "uf-tiara.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "uf-tophat.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "uf-vampirehair.png",
+      "raw": 576,
+      "rle": 34,
+      "ratio": 0.059027777777777776
+    },
+    {
+      "name": "uf-vape.png",
+      "raw": 576,
+      "rle": 22,
+      "ratio": 0.03819444444444445
+    },
+    {
+      "name": "uf-vr.png",
+      "raw": 576,
+      "rle": 64,
+      "ratio": 0.1111111111111111
+    },
+    {
+      "name": "uf-weldinggoggles.png",
+      "raw": 576,
+      "rle": 76,
+      "ratio": 0.13194444444444445
+    },
+    {
+      "name": "uf-wildblonde.png",
+      "raw": 576,
+      "rle": 158,
+      "ratio": 0.2743055555555556
+    },
+    {
+      "name": "uf-wildwhitehair.png",
+      "raw": 576,
+      "rle": 138,
+      "ratio": 0.23958333333333334
+    },
+    {
+      "name": "uf-zombie.png",
+      "raw": 576,
+      "rle": 172,
+      "ratio": 0.2986111111111111
+    },
+    {
+      "name": "um-3dglasses.png",
+      "raw": 576,
+      "rle": 34,
+      "ratio": 0.059027777777777776
+    },
+    {
+      "name": "um-albino.png",
+      "raw": 576,
+      "rle": 182,
+      "ratio": 0.3159722222222222
+    },
+    {
+      "name": "um-alien.png",
+      "raw": 576,
+      "rle": 196,
+      "ratio": 0.3402777777777778
+    },
+    {
+      "name": "um-ape.png",
+      "raw": 576,
+      "rle": 220,
+      "ratio": 0.3819444444444444
+    },
+    {
+      "name": "um-bandana.png",
+      "raw": 576,
+      "rle": 66,
+      "ratio": 0.11458333333333333
+    },
+    {
+      "name": "um-beanie.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-bigbeard.png",
+      "raw": 576,
+      "rle": 66,
+      "ratio": 0.11458333333333333
+    },
+    {
+      "name": "um-bigshades.png",
+      "raw": 576,
+      "rle": 62,
+      "ratio": 0.1076388888888889
+    },
+    {
+      "name": "um-blacklipstick.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-blondebob.png",
+      "raw": 576,
+      "rle": 118,
+      "ratio": 0.2048611111111111
+    },
+    {
+      "name": "um-blondeshort.png",
+      "raw": 576,
+      "rle": 78,
+      "ratio": 0.13541666666666666
+    },
+    {
+      "name": "um-blueeyeshadow.png",
+      "raw": 576,
+      "rle": 22,
+      "ratio": 0.03819444444444445
+    },
+    {
+      "name": "um-buckteeth.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "um-cap.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-capforward.png",
+      "raw": 576,
+      "rle": 52,
+      "ratio": 0.09027777777777778
+    },
+    {
+      "name": "um-chinstrap.png",
+      "raw": 576,
+      "rle": 52,
+      "ratio": 0.09027777777777778
+    },
+    {
+      "name": "um-choker.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "um-cigarette.png",
+      "raw": 576,
+      "rle": 46,
+      "ratio": 0.0798611111111111
+    },
+    {
+      "name": "um-classicshades.png",
+      "raw": 576,
+      "rle": 46,
+      "ratio": 0.0798611111111111
+    },
+    {
+      "name": "um-clowneyesblue.png",
+      "raw": 576,
+      "rle": 34,
+      "ratio": 0.059027777777777776
+    },
+    {
+      "name": "um-clowneyesgreen.png",
+      "raw": 576,
+      "rle": 34,
+      "ratio": 0.059027777777777776
+    },
+    {
+      "name": "um-clownnose.png",
+      "raw": 576,
+      "rle": 12,
+      "ratio": 0.020833333333333332
+    },
+    {
+      "name": "um-cowboyhat.png",
+      "raw": 576,
+      "rle": 44,
+      "ratio": 0.0763888888888889
+    },
+    {
+      "name": "um-dark.png",
+      "raw": 576,
+      "rle": 182,
+      "ratio": 0.3159722222222222
+    },
+    {
+      "name": "um-darkhair.png",
+      "raw": 576,
+      "rle": 114,
+      "ratio": 0.19791666666666666
+    },
+    {
+      "name": "um-do-rag.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-earring.png",
+      "raw": 576,
+      "rle": 14,
+      "ratio": 0.024305555555555556
+    },
+    {
+      "name": "um-eyemask.png",
+      "raw": 576,
+      "rle": 38,
+      "ratio": 0.06597222222222222
+    },
+    {
+      "name": "um-eyepatch.png",
+      "raw": 576,
+      "rle": 18,
+      "ratio": 0.03125
+    },
+    {
+      "name": "um-fedora.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-frontbeard.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-frontbearddark.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-frown.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-goat.png",
+      "raw": 576,
+      "rle": 24,
+      "ratio": 0.041666666666666664
+    },
+    {
+      "name": "um-goldchain.png",
+      "raw": 576,
+      "rle": 16,
+      "ratio": 0.027777777777777776
+    },
+    {
+      "name": "um-greeneyeshadow.png",
+      "raw": 576,
+      "rle": 22,
+      "ratio": 0.03819444444444445
+    },
+    {
+      "name": "um-halfshaved.png",
+      "raw": 576,
+      "rle": 78,
+      "ratio": 0.13541666666666666
+    },
+    {
+      "name": "um-handlebars.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "um-hoodie.png",
+      "raw": 576,
+      "rle": 290,
+      "ratio": 0.5034722222222222
+    },
+    {
+      "name": "um-hornedrimglasses.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "um-hotlipstick.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-knittedcap.png",
+      "raw": 576,
+      "rle": 60,
+      "ratio": 0.10416666666666667
+    },
+    {
+      "name": "um-light.png",
+      "raw": 576,
+      "rle": 182,
+      "ratio": 0.3159722222222222
+    },
+    {
+      "name": "um-luxuriousbeard.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-medicalmask.png",
+      "raw": 576,
+      "rle": 52,
+      "ratio": 0.09027777777777778
+    },
+    {
+      "name": "um-medium.png",
+      "raw": 576,
+      "rle": 182,
+      "ratio": 0.3159722222222222
+    },
+    {
+      "name": "um-messyhair.png",
+      "raw": 576,
+      "rle": 56,
+      "ratio": 0.09722222222222222
+    },
+    {
+      "name": "um-mohawk.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-mohawkdark.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-mohawkthin.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-mole.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-mustache.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-muttonchops.png",
+      "raw": 576,
+      "rle": 32,
+      "ratio": 0.05555555555555555
+    },
+    {
+      "name": "um-nerdglasses.png",
+      "raw": 576,
+      "rle": 46,
+      "ratio": 0.0798611111111111
+    },
+    {
+      "name": "um-normalbeard.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "um-normalbeardblack.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "um-orangeside.png",
+      "raw": 576,
+      "rle": 110,
+      "ratio": 0.1909722222222222
+    },
+    {
+      "name": "um-peakspike.png",
+      "raw": 576,
+      "rle": 48,
+      "ratio": 0.08333333333333333
+    },
+    {
+      "name": "um-pigtails.png",
+      "raw": 576,
+      "rle": 92,
+      "ratio": 0.1597222222222222
+    },
+    {
+      "name": "um-pilothelmet.png",
+      "raw": 576,
+      "rle": 154,
+      "ratio": 0.2673611111111111
+    },
+    {
+      "name": "um-pinkwithhat.png",
+      "raw": 576,
+      "rle": 130,
+      "ratio": 0.22569444444444445
+    },
+    {
+      "name": "um-pipe.png",
+      "raw": 576,
+      "rle": 86,
+      "ratio": 0.14930555555555555
+    },
+    {
+      "name": "um-policecap.png",
+      "raw": 576,
+      "rle": 72,
+      "ratio": 0.125
+    },
+    {
+      "name": "um-purpleeyeshadow.png",
+      "raw": 576,
+      "rle": 22,
+      "ratio": 0.03819444444444445
+    },
+    {
+      "name": "um-purplehair.png",
+      "raw": 576,
+      "rle": 82,
+      "ratio": 0.1423611111111111
+    },
+    {
+      "name": "um-purplelipstick.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-redmohawk.png",
+      "raw": 576,
+      "rle": 24,
+      "ratio": 0.041666666666666664
+    },
+    {
+      "name": "um-regularshades.png",
+      "raw": 576,
+      "rle": 24,
+      "ratio": 0.041666666666666664
+    },
+    {
+      "name": "um-rosycheeks.png",
+      "raw": 576,
+      "rle": 20,
+      "ratio": 0.034722222222222224
+    },
+    {
+      "name": "um-shadowbeard.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "um-shavedhead.png",
+      "raw": 576,
+      "rle": 24,
+      "ratio": 0.041666666666666664
+    },
+    {
+      "name": "um-silverchain.png",
+      "raw": 576,
+      "rle": 10,
+      "ratio": 0.017361111111111112
+    },
+    {
+      "name": "um-smallshades.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "um-smile.png",
+      "raw": 576,
+      "rle": 8,
+      "ratio": 0.013888888888888888
+    },
+    {
+      "name": "um-spots.png",
+      "raw": 576,
+      "rle": 34,
+      "ratio": 0.059027777777777776
+    },
+    {
+      "name": "um-straighthair.png",
+      "raw": 576,
+      "rle": 134,
+      "ratio": 0.2326388888888889
+    },
+    {
+      "name": "um-straighthairblonde.png",
+      "raw": 576,
+      "rle": 134,
+      "ratio": 0.2326388888888889
+    },
+    {
+      "name": "um-straighthairdark.png",
+      "raw": 576,
+      "rle": 134,
+      "ratio": 0.2326388888888889
+    },
+    {
+      "name": "um-stringyhair.png",
+      "raw": 576,
+      "rle": 52,
+      "ratio": 0.09027777777777778
+    },
+    {
+      "name": "um-tasslehat.png",
+      "raw": 576,
+      "rle": 288,
+      "ratio": 0.5
+    },
+    {
+      "name": "um-tiara.png",
+      "raw": 576,
+      "rle": 28,
+      "ratio": 0.04861111111111111
+    },
+    {
+      "name": "um-tophat.png",
+      "raw": 576,
+      "rle": 36,
+      "ratio": 0.0625
+    },
+    {
+      "name": "um-vampirehair.png",
+      "raw": 576,
+      "rle": 46,
+      "ratio": 0.0798611111111111
+    },
+    {
+      "name": "um-vape.png",
+      "raw": 576,
+      "rle": 22,
+      "ratio": 0.03819444444444445
+    },
+    {
+      "name": "um-vr.png",
+      "raw": 576,
+      "rle": 62,
+      "ratio": 0.1076388888888889
+    },
+    {
+      "name": "um-weldinggoggles.png",
+      "raw": 576,
+      "rle": 76,
+      "ratio": 0.13194444444444445
+    },
+    {
+      "name": "um-wildblonde.png",
+      "raw": 576,
+      "rle": 166,
+      "ratio": 0.2881944444444444
+    },
+    {
+      "name": "um-wildwhitehair.png",
+      "raw": 576,
+      "rle": 158,
+      "ratio": 0.2743055555555556
+    },
+    {
+      "name": "um-zombie.png",
+      "raw": 576,
+      "rle": 192,
+      "ratio": 0.3333333333333333
+    }
+  ]
+}
