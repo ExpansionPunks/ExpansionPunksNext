@@ -6,10 +6,10 @@ It is a transparency record, not signing authority. For INIT-01, each signer run
 
 ## Current status
 
-Checked on **December 23, 2026**:
+Checked on **December 24, 2026**:
 
 - Treasury Safe: `0x6Df748fD1d9154FFAEa6F2F59d369cCaCc1c9F2c`
-- Safe state: **3-of-10**, next nonce `88`, with no enabled module or guard, holding `45.164767062052652280 ETH` and 46 legacy xPunks
+- Safe state: **3-of-10**, next nonce `89`, with no enabled module or guard, holding `17.049430119615795684 ETH` and 46 legacy xPunks
 - The owner update executed successfully on October 3, 2026:
   [`0x9141fc5cf6b25e0c139f6132dd595cf0d2b752306853b85860c5ee5c04bb8731`](https://etherscan.io/tx/0x9141fc5cf6b25e0c139f6132dd595cf0d2b752306853b85860c5ee5c04bb8731)
 - The old nonce-82 drafts are obsolete. They include an old 5 ETH development-payment draft and must not be reused.
@@ -21,7 +21,8 @@ Checked on **December 23, 2026**:
 - CON-04 was skipped. The Safe holds no USDC and will not hold USDC again, and the CoW relayer can only move tokens against an order the Safe itself signs, so the residual allowance exposes nothing.
 - All eight contracts were deployed on December 21, 2026 and verified with Exact Match. Addresses and transactions are in the [deployment record](../mainnet-deployment-record.md).
 - PAY-01 executed at nonce `87` on December 22, 2026 in [`0x12882220fca1c37e98a0f71329db104ad7b5243a093d9a14eb1e517dbf322550`](https://etherscan.io/tx/0x12882220fca1c37e98a0f71329db104ad7b5243a093d9a14eb1e517dbf322550): 5 ETH to floar.eth.
-- INIT-01 is next, at nonce `88`. Rerun `VerifyMainnet` before signing and sign only the hash it prints that day.
+- INIT-01 executed at nonce `88` on December 24, 2026 at 21:04:35 UTC in [`0xf1e7080426e0d96618b40938306069f6619283385caf85597fdb35a8d14a53ee`](https://etherscan.io/tx/0xf1e7080426e0d96618b40938306069f6619283385caf85597fdb35a8d14a53ee), funding the RewardsDistributor with `28.115336943436856596 ETH` and opening migration.
+- TEST-01: the first migration, #19734, succeeded in [`0x385d03540435cb9769dc1b52db474a92946c90a231a12fa3a6183295a3d4ea65`](https://etherscan.io/tx/0x385d03540435cb9769dc1b52db474a92946c90a231a12fa3a6183295a3d4ea65). A participation claim is still to be tested.
 
 ## The sequence at a glance
 
@@ -36,9 +37,9 @@ Checked on **December 23, 2026**:
 | 5 | REL-01 | Freeze the Merkle tree, the sweep Safe, and `release/mainnet-inputs.json` | Public evidence | Complete |
 | 6 | PAY-01 | First 5 ETH XIP 24 milestone | Safe | Complete (nonce 87) |
 | 7 | DEP-01..08 | Deploy all eight contracts through the CREATE2 factory | Deployer `0x930b…76a6` | Complete (December 21, 2026) |
-| 8 | VER-01 | Etherscan Exact Match and the public verifier, 72-hour window | Anyone | Exact Match done; window closes 2026-12-24 20:46 UTC |
-| 9 | INIT-01 | Fund RewardsDistributor and open migration atomically | Safe | Next, at nonce 88 |
-| 10 | TEST-01 | Controlled migration and reward smoke test | Test holder | Immediately after INIT-01 |
+| 8 | VER-01 | Etherscan Exact Match and the public verifier, 72-hour window | Anyone | Complete (window closed 2026-12-24 20:46 UTC) |
+| 9 | INIT-01 | Fund RewardsDistributor and open migration atomically | Safe | Complete (nonce 88) |
+| 10 | TEST-01 | Controlled migration and reward smoke test | Test holder | Migration and base reward done; participation claim open |
 | 11 | CUST-01/02 | Fund grant and supporting-cost custody | Safe | After INIT-01 |
 | 12 | NFT-01.. | Recover DAO xPunks from NFTX; later move prizes into raffle custody | Safe | Recovery complete; custody open |
 | 13 | PAY-02 | Second 5 ETH XIP 24 milestone | Safe | Four weeks after launch |
@@ -217,7 +218,7 @@ This is the only Safe transaction required to activate the immutable migration s
 | Token | `ExpansionPunksOnchainV2` at its published CREATE2 address |
 | Token codehash | As printed by `VerifyMainnet` |
 | ETH value | 28,115,336,943,436,856,596 wei (28.115336943436856596 ETH) |
-| safeTxHash at nonce 88 | `0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952` (2026-12-22). Rerun `VerifyMainnet`: it changes if anything executes on the Safe first |
+| safeTxHash at nonce 88 | `0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952` (executed 2026-12-24) |
 | Safe operation | `CALL`, with zero safeTxGas, baseGas, gasPrice, gasToken and refundReceiver |
 
 Each signer runs `VerifyMainnet` themselves and confirms that the Safe app's `safeTxHash` equals the hash it printed. Decoding the calldata is not enough, because the Merkle root, totals and sweep receiver are distributor constructor values, not calldata. INIT-01 must not be bundled with grants, payments, custody moves, owner changes or NFT transfers. A revert leaves all ETH in the Safe.

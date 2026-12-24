@@ -2,12 +2,12 @@
 
 xPunksOnchain moves each legacy ExpansionPunk into a fully onchain contract. It preserves the punk number and permanently sends the legacy token to the Ethereum dead address.
 
-Mainnet migration is not open yet. Use only https://xpunksonchain.netlify.app.
+Mainnet migration opened on 24 December 2026. Base and participation rewards close on 24 December 2027 at 21:04:35 UTC; migration itself never closes. Use only https://xpunksonchain.netlify.app.
 
 ## Before you begin
 
 - Connect the wallet that owns the legacy xPunk.
-- Switch to Ethereum mainnet after the official launch.
+- Switch to Ethereum mainnet.
 - Keep enough ETH for approval and migration gas.
 - Confirm the migration address against the public deployment record.
 - Never send a punk or ETH directly to a contract address.

@@ -1,6 +1,6 @@
 # xPunksOnchain mainnet deployment record
 
-> Status 2026-12-23: all eight contracts are deployed and publicly verified. The first 5 ETH XIP 24 milestone executed at treasury nonce 87. The 72-hour verification window, INIT-01 (now treasury nonce 88) and the controlled migration are still to come. Every value below was read from Ethereum mainnet.
+> Status 2026-12-24: all eight contracts are deployed, publicly verified and funded. INIT-01 executed at treasury nonce 88 after the 72-hour verification window closed, which opened migration onchain. The first migration, punk #19734, succeeded. A participation claim has not been tested on mainnet yet. Every value below was read from Ethereum mainnet.
 
 ## Release identity
 
@@ -19,9 +19,9 @@
 | Dry-run output published | Addresses posted in Discord before the deploy |
 | Deployment blocks | 26,680,098 to 26,680,165 (2026-12-21 16:56:47 UTC to 2026-12-21 17:10:11 UTC) |
 | Deployment cost | 0.005857370438133761 ETH for 19,626,674 gas |
-| Verification window opened and closed | Record published on GitHub 2026-12-21 20:46 UTC, with all four logic contracts Exact Match on Etherscan and Sourcify. The 72-hour window counts from that publication and closed 2026-12-24 20:46 UTC |
-| Verification block | TBD |
-| Public launch time | TBD |
+| Verification window opened and closed | Record published on GitHub 2026-12-21 20:46 UTC, with all four logic contracts Exact Match on Etherscan and Sourcify. The 72-hour window counted from that publication and closed 2026-12-24 20:46 UTC |
+| Verification block | 26,702,606 (2026-12-24 20:26 UTC): last `VerifyMainnet` run before INIT-01, PASS |
+| Migration opened onchain | Block 26,702,796 (2026-12-24 21:04:35 UTC), by INIT-01. The announcement follows separately |
 
 ## Contracts
 
@@ -63,13 +63,15 @@ Runtime codehashes of the logic contracts, each equal to a local compile of the 
 | Merkle root | `0x725228d7ac8bd99618cdf86401dc7f7ced644391c158662dd49b586194c83f41` | same | Yes |
 | Participation total | 12,049,430,118,615,795,684 wei | same | Yes |
 | Funding target | 28,115,336,943,436,856,596 wei | same | Yes |
-| Funded balance at initialization | TBD | TBD | TBD |
-| Base reward per punk | 1,606,590,682,482,106 wei (expected) | TBD at INIT-01 | TBD |
+| Funded balance at initialization | 28,115,336,943,436,856,596 wei | same | Yes |
+| Base reward per punk | 1,606,590,682,482,106 wei | same | Yes |
 | Terminal sweep address | `0xfc722228615A5ab06cBd390D5862305d0C93D9f9` | constructor argument, checked by `VerifyMainnet` | Yes |
-| Token address | `0x49e629252049Df49E355C8Bc977c44186D9AF395` | `token()` is zero until INIT-01 | Pending |
-| Reward clock start | TBD | `start()` is 0 (not initialized) | Pending |
+| Token address | `0x49e629252049Df49E355C8Bc977c44186D9AF395` | same (`token()`) | Yes |
+| Reward clock start | INIT-01 block timestamp | `start()` = 1798146275 (2026-12-24 21:04:35 UTC) | Yes |
+| Base and participation rewards close | start + 365 days | 2027-12-24 21:04:35 UTC | Yes |
+| Latch window closes, sweep opens | start + 730 days | 2028-12-23 21:04:35 UTC | Yes |
 
-INIT-01 as printed by `VerifyMainnet` on 2026-12-22 at Safe nonce 88: to `0xce5D7f00eB7759C03973b785A9b46ca76B507885`, value 28,115,336,943,436,856,596 wei, data `0xbe13f47c…ca788e`, `safeTxHash` `0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952`. The nonce-87 hash `0xd59572fb…c75f` printed on 2026-12-21 is void: nonce 87 executed the first XIP 24 payment. The hash changes if any other Safe transaction executes first, so every signer must rerun the verifier right before signing and sign only the hash it prints that day.
+INIT-01 executed at Safe nonce 88 in [`0xf1e7…3ee`](https://etherscan.io/tx/0xf1e7080426e0d96618b40938306069f6619283385caf85597fdb35a8d14a53ee), block 26,702,796: to `0xce5D7f00eB7759C03973b785A9b46ca76B507885`, value 28,115,336,943,436,856,596 wei, data `0xbe13f47c…ca788e`, `safeTxHash` `0x2e519992d65235f63069e95cc4ccc1957d6b3ba3aa6edc337beb5660f7f12952`. That is the hash `VerifyMainnet` printed on 2026-12-22 and again on 2026-12-24 before signing. The Safe held 17.049430119615795684 ETH afterwards. The nonce-87 hash `0xd59572fb…c75f` printed on 2026-12-21 is void: nonce 87 executed the first XIP 24 payment.
 
 ## Relationship checks
 
@@ -78,7 +80,7 @@ INIT-01 as printed by `VerifyMainnet` on 2026-12-22 at Safe nonce 88: to `0xce5D
 - [x] Token references the legacy contract, the renderer and the rewards contract.
 - [x] Constructor values match `release/mainnet-inputs.json` at the deploy commit.
 - [x] Every runtime codehash matches a local compile of the same initcode, as `VerifyMainnet` reports.
-- [ ] Rewards contract points back to the token (set by INIT-01).
+- [x] Rewards contract points back to the token (set by INIT-01).
 - [ ] Each INIT-01 signer's own `VerifyMainnet` run printed the `safeTxHash` they signed.
 
 ## Verification results
@@ -92,10 +94,10 @@ INIT-01 as printed by `VerifyMainnet` on 2026-12-22 at Safe nonce 88: to `0xce5D
 | 10,000 deployed outputs | 6,085 pixel-exact, 3,915 alpha rounding (max Δ 4), 0 structural; max perceptual distance 3/64. All 10,000 mainnet SVGs are byte-identical to the Sepolia renders (sha256 over all in ID order `b547b4ac…f27039`) | `verify/report/REPORT.md` |
 | IPFS originals used for the art check | 50 random punks (seed 20261221) downloaded fresh from `gateway.pinata.cloud` are byte-identical to the cached originals | `verify/compare.py` cache, CID `QmaopicL9xSveFUTeuxj4iQDVBKgdg5k3b2iGkHaMzsK6b` |
 | Worst-case tokenURI gas | 3,945,725 gas (renderer `tokenURI(13016)`) | `cast estimate` against mainnet |
-| Controlled same-ID migration | TBD (after INIT-01) | TBD |
-| Legacy token at dead address | TBD (after INIT-01) | TBD |
-| Automatic base reward | TBD (after INIT-01) | TBD |
-| Participation claim | TBD (after INIT-01) | TBD |
+| Controlled same-ID migration | PASS: #19734 minted to its previous owner on the new contract, 227,880 gas | [`0x385d…a65`](https://etherscan.io/tx/0x385d03540435cb9769dc1b52db474a92946c90a231a12fa3a6183295a3d4ea65), block 26,702,814 |
+| Legacy token at dead address | PASS: legacy `ownerOf(19734)` is `0x…dEaD` | Same transaction |
+| Automatic base reward | PASS: 1,606,590,682,482,106 wei paid in the migration transaction, nothing pending | `BaseRewardPaid` in the same transaction |
+| Participation claim | Not tested on mainnet yet | The test wallet has no allocation |
 | Website inventory refresh | TBD (after INIT-01) | TBD |
 | Rabby smoke test | TBD (after INIT-01) | TBD |
 | MetaMask smoke test | TBD (after INIT-01) | TBD |
@@ -111,20 +113,21 @@ For `docs/website-launch-switch.md`. Set them all together in Netlify, then trig
 | `NEXT_PUBLIC_MAINNET_FROM_BLOCK` | `26680165` (token deployment block) |
 | `NEXT_PUBLIC_MAINNET_REWARDS` | `0xce5D7f00eB7759C03973b785A9b46ca76B507885` |
 | `NEXT_PUBLIC_MAINNET_RENDERER_ADDRESS` | `0x18d68e939bc89a4eE5Ab33008E830D6798E0C142` |
-| `NEXT_PUBLIC_MAINNET_MERKLE_URL` | `https://raw.githubusercontent.com/ExpansionPunks/ExpansionPunksNext/site-v1/.context/data/rewards/output/merkle.json` (resolves; root and 3,016 leaves match) |
+| `NEXT_PUBLIC_MAINNET_MERKLE_URL` | `https://raw.githubusercontent.com/ExpansionPunks/ExpansionPunksNext/site-v2/.context/data/rewards/output/merkle.json` (resolves; root and 3,016 leaves match) |
 | `NEXT_PUBLIC_MAINNET_RPC_URL` | A dedicated Infura endpoint restricted to the official site origin. Set in Netlify, not in this repository |
 
 ## Controlled migration
 
 | Field | Value |
 | --- | --- |
-| Token ID | TBD |
-| Wallet | TBD |
-| Approval transaction | TBD |
-| Migration transaction | TBD |
-| Participation claim | TBD or not eligible |
+| Token ID | 19734 |
+| Site used | A local copy of the mainnet-stage build, before the production site switched |
+| Wallet | `0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6` |
+| Approval transaction | [`0x7d3c…b58`](https://etherscan.io/tx/0x7d3c3a24eb532d50335a757288309f0d2cd92160103aff658a5bc9d34e9efb58), block 26,702,812 |
+| Migration transaction | [`0x385d…a65`](https://etherscan.io/tx/0x385d03540435cb9769dc1b52db474a92946c90a231a12fa3a6183295a3d4ea65), block 26,702,814 (2026-12-24 21:08:11 UTC) |
+| Participation claim | Not eligible |
 | Old owner | `0x000000000000000000000000000000000000dEaD` |
-| New owner | TBD |
+| New owner | `0x930b9Cc24c46C341803e5fEFb3590bDb4FF576a6` |
 
 ## Sign-off
 

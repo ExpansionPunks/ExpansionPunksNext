@@ -12,8 +12,16 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  # Ship stage: public narrative site, wallet + migration gated.
-  NEXT_PUBLIC_SITE_STAGE = "content"
+  # Mainnet stage (switched right after INIT-01). Migration and claims open only
+  # while every value below is valid; a partial config fails closed to read-only.
+  NEXT_PUBLIC_SITE_STAGE = "mainnet"
+  NEXT_PUBLIC_MAINNET_MIGRATION_ADDRESS = "0x49e629252049Df49E355C8Bc977c44186D9AF395"
+  NEXT_PUBLIC_MAINNET_REWARDS = "0xce5D7f00eB7759C03973b785A9b46ca76B507885"
+  NEXT_PUBLIC_MAINNET_RENDERER_ADDRESS = "0x18d68e939bc89a4eE5Ab33008E830D6798E0C142"
+  # Token deployment block: the inventory log scan starts here.
+  NEXT_PUBLIC_MAINNET_FROM_BLOCK = "26680165"
+  NEXT_PUBLIC_MAINNET_MERKLE_URL = "https://raw.githubusercontent.com/ExpansionPunks/ExpansionPunksNext/site-v2/.context/data/rewards/output/merkle.json"
+  # NEXT_PUBLIC_MAINNET_RPC_URL is set in the Netlify UI only, never here.
   # The official launch URL (decided 2026-12-23). Share cards and canonical links
   # use it, including on deploy previews.
   NEXT_PUBLIC_SITE_URL = "https://xpunksonchain.netlify.app"

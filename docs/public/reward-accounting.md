@@ -140,7 +140,7 @@ All 3,016 proofs verify and allocations sum exactly to `12.049430118615795684 ET
 | USDC conversion | `0xfb9a0c32…76971` | 26,684.644243 USDC → 11.903233037230990880 WETH | Complete |
 | CoW USDC allowance revocation | none | 0 ETH | Skipped (the Safe holds 0 USDC) |
 | First development milestone | nonce 87, [`0x1288…550`](https://etherscan.io/tx/0x12882220fca1c37e98a0f71329db104ad7b5243a093d9a14eb1e517dbf322550) | 5 ETH | Complete |
-| RewardsDistributor payable initialization | nonce 88, `0x2e519992…2952` | 28.115336943436856596 ETH | Next |
+| RewardsDistributor payable initialization | nonce 88, [`0xf1e7…3ee`](https://etherscan.io/tx/0xf1e7080426e0d96618b40938306069f6619283385caf85597fdb35a8d14a53ee) | 28.115336943436856596 ETH | Complete |
 | Grant custody funding | TBD | TBD | Not prepared |
 | Supporting-cost custody | TBD | TBD | Not prepared |
 | Second development milestone | TBD | 5 ETH | Due after support |
@@ -151,7 +151,7 @@ All 3,016 proofs verify and allocations sum exactly to `12.049430118615795684 ET
 - [x] Record conversion output and pin the settled balance.
 - [x] Reconcile every bucket to the wei with no rounding gap.
 - [x] CoW USDC allowance: skipped, the Safe holds 0 USDC (CON-04 in the ledger).
-- [ ] Match participation allocation sum to the constructor (`node scripts/release/check-merkle.mjs`).
+- [x] Match participation allocation sum to the constructor (`node scripts/release/check-merkle.mjs`).
 - [ ] Confirm the single payable Safe initialization transaction against your own `VerifyMainnet` run.
 - [x] Verify the selected sweep Safe against the release policy and publish the address and owners.
 - [ ] Have a second signer compare all values and addresses.

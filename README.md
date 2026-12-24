@@ -2,7 +2,9 @@
 
 This repository holds everything behind the onchain migration of ExpansionPunks. That means the contracts, the art data they store, the reward calculation, and the treasury record. The website links here for every claim it makes. Each file you might doubt comes with a command that rebuilds it, so you can check our work instead of trusting it.
 
-**Status: deployed, not yet funded.** The contracts went live on Ethereum mainnet on 21 December 2026. Addresses, transaction hashes and verification output are in the [deployment record](docs/mainnet-deployment-record.md). Migration opens once the DAO treasury funds the reward contract.
+**Status: live.** The contracts went live on Ethereum mainnet on 21 December 2026. The DAO treasury funded the reward contract on 24 December 2026, which opened migration. Addresses, transaction hashes and verification output are in the [deployment record](docs/mainnet-deployment-record.md).
+
+Base and participation rewards close on 24 December 2027 at 21:04:35 UTC. Migration itself never closes.
 
 ## Official channels
 

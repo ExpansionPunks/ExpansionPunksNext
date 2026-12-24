@@ -23,6 +23,8 @@ xPunksOnchain favors immutability and public verification over administrative re
 - Merkle eligibility cannot be amended after deployment.
 - An eligible wallet must migrate at least one punk before claiming participation.
 - Months 12-24 form a separate pro-rata claim period; residue then goes to the immutable terminal destination.
+- The months 12-24 pot holds everything left at that point: unclaimed participation, forfeited pending credit and the base reward of punks that can never migrate. It is shared per punk migrated in year 1, so a holder who buys and migrates punks late in year 1 gets a larger share.
+- The token gives the reward hook a fixed 250,000 gas. The worst case measured on today's gas schedule is about 132,000. If a future Ethereum upgrade raises storage costs enough to break that limit, migrations still succeed but pay no base reward and earn no latch weight; the site shows this from the `RewardsHookFailed` event.
 
 ## Wallets and infrastructure
 
