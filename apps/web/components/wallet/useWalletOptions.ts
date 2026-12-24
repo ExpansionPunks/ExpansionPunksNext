@@ -12,9 +12,12 @@ function subscribeToInjectedWallet(onStoreChange: () => void) {
     onStoreChange();
   };
   window.addEventListener("eip6963:announceProvider", handleProviderAnnouncement);
+  // Some wallet browsers inject window.ethereum late and announce it with this event.
+  window.addEventListener("ethereum#initialized", onStoreChange);
   window.dispatchEvent(new Event("eip6963:requestProvider"));
   return () => {
     window.removeEventListener("eip6963:announceProvider", handleProviderAnnouncement);
+    window.removeEventListener("ethereum#initialized", onStoreChange);
   };
 }
 

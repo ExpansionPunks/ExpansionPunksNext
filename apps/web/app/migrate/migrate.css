@@ -1067,6 +1067,12 @@
   font-size: var(--fs-13);
 }
 
+.wallet-mobile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-12);
+}
+
 .wallet-picker {
   position: absolute;
   top: calc(100% + var(--s-6));

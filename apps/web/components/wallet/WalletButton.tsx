@@ -4,8 +4,10 @@ import { useState } from "react";
 import { useConnect } from "wagmi";
 import type { Connector } from "wagmi";
 import { Button } from "@/components/ui/Button";
+import { MobileWalletLinks } from "@/components/wallet/MobileWalletLinks";
 import { useWalletOptions } from "@/components/wallet/useWalletOptions";
 import { WalletPickerPopover } from "@/components/wallet/WalletPickerPopover";
+import { isMobileDevice } from "@/lib/mobile-wallets";
 import type { WalletOption } from "@/lib/wallet-options";
 
 function describeConnectionError(error: unknown) {
@@ -48,6 +50,11 @@ export function WalletButton({ variant = "primary" }: { variant?: "primary" | "s
     if (options.length === 1) void connectTo(options[0]);
     else if (options.length > 1) setPickerOpen(true);
   };
+
+  // The server render assumes a wallet, so this branch only ever runs in the browser.
+  if (!injectedWalletAvailable && isMobileDevice(navigator.userAgent, navigator.maxTouchPoints)) {
+    return <MobileWalletLinks variant={variant} />;
+  }
 
   return (
     <div className="wallet-control">
